@@ -1,0 +1,412 @@
+INITIAL TEXT - COMPLETE TEXT
+Established by the regulation no. 4 of the Senate of Tallinna Tehnikaülikool on 19.05.2026
+Date of entry into force of the revision: 21.05.2026. The provision § 21 subsection 3 enters into force on 31.08.2026. The provision § 41 enters into force on 01.08.2026.
+	
+Regulation on Educational Organization
+The regulation is established based on § 3 subsection 6 of the Higher Education Act and § 5 subsection 3 point 1 of the Tallinna Tehnikaülikool Act.
+Chapter 1 
+GENERAL PROVISIONS
+    § 1. Task
+        (1) The regulation on educational organization (hereinafter referred to as the regulation) governs the organization of level studies I and II at Tallinna Tehnikaülikool (hereinafter referred to as the university). The provisions of the regulation apply to doctoral studies to the extent that no other provisions arise from the university's other legal acts. 
+        (2) The regulation is a general order that must be followed by all participants in the educational process. The purpose of the regulation is to ensure equal treatment of students and transparency in the organization of educational activities.
+    § 2. General Principles of Educational Organization
+        (1) Educational activities are conducted based on study programmes. The structure, conditions for the preparation, opening, modification, and closure of level study programmes are established in the study programme statute approved by the university senate.
+        (2) Educational activities are conducted in Estonian and English. Instruction in Estonian-language study programmes occurs in Estonian at least 60% of the time. In English-language study programmes, the teaching of Estonian language and culture is at least 6 EAP.
+        (3) Organizationally, education takes place in the form of full-time and session-based studies. Full-time study is a form of education where studying is the main activity of the student and educational activities are primarily organized on weekdays. Session-based study is a form of education where educational activities occur in sessions, cycles, and/or on weekends, with an emphasis on independent work by the student.
+        (4) Educational activities are conducted through contact learning, internships, and independent work. Contact learning is conducted in the format of lectures, practical classes, and exercise sessions.
+        (5) For students studying in study programmes related to maritime safety, participation in educational activities is mandatory throughout the entire study period.
+        (6) The study information system (hereinafter referred to as ÕIS) is the university's official environment for exchanging educational organization information. The rector establishes the purposes of processing ÕIS data (including personal data), the composition of the data, the procedure and method of data processing, and data exchange with third parties.
+        (7) For the purpose of ensuring the quality of educational organization and activities, feedback is requested from students. The rector establishes the rules for requesting and considering feedback on educational activities.
+        (8) The university processes personal data for conducting educational activities and providing related support services in accordance with the personal data processing and protection procedure established by the rector.
+        (9) In case of contradictions between the provisions of the regulation and the English translation, the provisions of the regulation shall prevail.
+        (10) The specificities of the organization of joint study programmes and double degree programmes are established in the cooperation agreement concluded between higher education institutions.
+    § 3. Academic Calendar
+        (1) The unit of time accounting for educational activities at the university is the academic year, which consists of two 20-week semesters (autumn and spring semester). Each semester generally includes up to 16 weeks of scheduled educational activities. The study semester is divided into two half-semesters. The beginning and end of semesters and other significant deadlines for educational activities are determined by specific dates in the academic calendar of each academic year, which is established by the rector.
+        (2) During the week preceding the autumn semester (the pre-week), introductory lectures about the university and educational organization are held for first-year students. The week of the Christmas break is not counted as part of the autumn semester.
+        (3) The dean may establish additional academic deadlines in the faculty as necessary in accordance with the academic calendar.
+    § 4. Students
+        (1) Students include regular students, guest students, foreign guest students, externs, and continuing education students.
+        (2) A student is a person who is enrolled in higher education studies at the university.
+        (3) A guest student is a student enrolled at the university who studies at another higher education institution in Estonia or abroad, or who is doing an internship abroad based on the dean's order for a limited period, or a student from another Estonian higher education institution who is admitted to study at the university based on the order of the vice-rector for academic affairs for a limited period. A foreign guest student is a person who is enrolled at a higher education institution in a foreign country and who studies or does an internship at the university based on the order of the vice-rector for academic affairs for a limited period.
+        (4) An extern is a person who is eligible to defend a graduation thesis or take a final exam. A contract is concluded with the extern for one semester, they are not enrolled, and they do not have student status. 
+        (5) A continuing education student is a person who studies under a non-formal education curriculum in continuing education, micro-degree or micro-qualification studies, or by completing subjects of formal education curricula in open studies. The status and organization of studies for continuing education students are established in the continuing education regulations set by the university senate. 
+        (6) This regulation applies to guest students, foreign guest students, externs, and continuing education students to the extent that no other provisions arise from the university's other legal acts.
+Chapter 2 
+COMPLETION OF THE STUDY PROGRAMME, STUDY PERIOD, STUDY LOAD, STUDY VOLUME
+    § 5. Completion of the study programme and study period
+        (1) A student is obliged to complete the study programme, adhere to the principles of academic ethics in their studies, and follow the good practices of learning and teaching approved by the study committee. 
+        (2) The study programme is considered completed when the student has passed the subjects and internship specified in the study programme, including passing the final exam or defending the graduation thesis, completed the modules specified in the study programme, including the various parts of the modules, and collected the number of credits specified in the study programme.
+        (3) The nominal duration of the study programme is the study period specified in the programme in academic years, which is required to complete the study programme based on 60 European Credit Transfer and Accumulation System credits (hereinafter EAP) per academic year, 30 EAP per semester. One EAP corresponds to approximately 26 hours of student study.
+        (4) The nominal study period of a student generally corresponds to the nominal duration of the study programme. The nominal study period of a student is extended: 
+            1) by the time spent on academic leave; 
+            2) by one semester during which the student studied abroad and for which the university recognizes at least 15 EAP of the completed studies; 
+            3) for a student whose proficiency in Estonian as the language of instruction does not meet the requirements for studying at the higher education level and who has been assigned to an in-depth study of the state language based on the regulations and conditions established by the senate of Tallinna Tehnikaülikool; 
+            4) for a student whose duration of maritime internship according to the study programme is longer than six months, by the duration of the internship.
+        (5) Upon enrollment, a limit for the semesters based on the nominal duration of the study programme is allocated to the student for the purpose of accounting for study time in the ÕIS (Student Information System) (hereinafter SEL). The allocated SEL decreases by one after each semester studied by the student. SEL does not decrease in cases and conditions specified in subsection 4 of this paragraph when the nominal study period of the student is extended. 
+        (6) If the student has not completed their study programme in full by the end of the last semester of the nominal study period, the student continues their studies in the study programme (extension of the study period) until they meet at least the requirements for part-time study or until a provision from § 31 of the regulation applies for the student's expulsion. 
+        (7) In completing the study programme, the university takes into account previous studies and work experience (hereinafter VÕTA) according to the regulations established by the university senate for the recognition of previous studies and work experience.
+        (8) A student has the right to graduate from the university based on the version of the study programme under which they started studying, provided that no more than two years have passed since the beginning of their studies in addition to the nominal duration of the study programme.
+    § 6. Study load and study volume
+        (1) Studies at the university are conducted on a full-time and part-time basis. Upon entering the university, the student decides whether to study full-time or part-time in the first academic year, unless the study programme allows for only full-time or only part-time study. The study load chosen by the student is determined by the order of the vice-rector for academic affairs during the student's enrollment or re-enrollment.
+        (2) In full-time studies, the student must accumulate at least 22.5 EAP from suitable courses in their study programme by the end of each academic year for each semester attended since the last enrollment. 
+        (3) In part-time studies, the student must accumulate 15–22 EAP from suitable courses in their study programme by the end of each academic year for each semester attended since the last enrollment. 
+        (4) The calculation of the study load is based on the volume of study in EAP that must be completed according to the study programme for the semesters studied by the student.  
+        (5) The study volume includes the courses completed during the semester as specified in the study programme and the volume calculated based on the VÕTA application in EAP. The volume of study that must be completed according to the study programme also includes the courses chosen in the free study module, but not more than the volume specified for the free study module in the study programme. 
+        (6) The nominal volume of study to be completed for each semester studied is 30 EAP, and the nominal volume is calculated cumulatively. 
+        (7) A student studying for free has a required study volume of 30 EAP for each semester studied. EAP is calculated cumulatively for the entire nominal study period, and the allowed absence, for which study costs do not need to be reimbursed, is a total of 6 EAP for the semesters studied. 
+        (8) While studying at a foreign higher education institution, a student studying for free must complete at least 15 EAP of suitable courses in their study programme each semester to fulfill the nominal study volume. In the semester following the study abroad, the student must complete courses such that the total EAP from the semester studied abroad and the subsequent semester from suitable courses in their study programme is at least 30 EAP. The calculation of EAP is done cumulatively.
+        (9) The following achievements are included in the required 30 EAP volume: 
+            1) internships, mandatory and elective courses completed in the volume specified for the study programme;
+            2) elective courses completed in the volume specified for the study programme;
+            3) elective courses completed in addition to the volume of elective courses specified in the module;
+            4) courses completed at a foreign higher education institution that have been previously coordinated with the programme director, converted into EAP;
+            5) courses accounted for in the study programme through VÕTA.
+        (10) At the end of each academic year, the university cumulatively assesses the student's entire previous study volume based on the fulfillment of the study load for the next academic year. The basis for changing the study load is the organization of the teaching.
+        (11) When changing the study load:
+            1) a student who has not met the requirements of full-time study will be transferred to part-time study; 
+            2) a student who has studied part-time and has met the requirements of full-time study will be transferred to full-time study, unless the student is enrolled in a study programme that allows only part-time study; 
+            3) a student who has not met the requirements of part-time study will be expelled due to insufficient progress according to § 31 (4) point 2 of these regulations. 
+        (12) A student must declare and complete at least 15 EAP of courses from their study programme in the first semester of participation in studies, regardless of the chosen study load and the EAP accounted for through VÕTA. The courses from the study programme also include those chosen in the free study module, but not more than the volume specified for the free study module in the study programme. In justified cases, the dean has the right to allow the student to declare and complete fewer courses than required based on the student's application.
+        (13) A student studying under the curriculum related to the Maritime Safety Act must complete all the courses and internships of the standard study plan from previous semesters before starting the annual maritime internship.
+Chapter 3 
+STUDYING AS A GUEST STUDENT, CHANGE OF STUDY FORM AND CURRICULUM, AND CONTINUATION OF STUDIES
+    § 7. Studying as a guest student in Estonia and abroad
+        (1) A student has the opportunity to study as a guest student at another higher education institution in Estonia, at a foreign higher education institution, or to undertake an internship abroad according to the procedure established by the Vice-Rector for Academic Affairs for applying as a guest student.
+        (2) The nominal study period of a student who has moved to study at a foreign higher education institution is extended by one semester for each semester spent at the foreign higher education institution, provided that the courses completed at the foreign higher education institution are credited towards the student's curriculum for at least 15 EAP per semester. The extension of the nominal study period occurs after the end of the study period at the foreign higher education institution when the VÕTA application submitted by the student is approved. If it turns out that the conditions for extending the nominal study period have not been met, the extension will not take place. 
+        (3) The nominal study period of a student who has moved abroad for an internship is extended by one semester if the internship completed during the semester is credited towards the student's curriculum for at least 15 EAP. The extension of the nominal study period occurs after the result of the internship course is recorded in the ÕIS. If it turns out that the conditions for extending the nominal study period have not been met, the extension will not take place.
+(4) After the end of the nominal study period or during the semester of academic leave, the nominal study period of a student who has moved abroad for studies will not be extended for the semesters spent at the foreign higher education institution. If a student studying for free moves to study abroad in the first semester following the nominal study period and does not take the final exam at the end of that semester/does not defend their graduation thesis, but completes courses worth at least 15 EAP in the foreign studies and applies for their credit towards the curriculum, they can take the final exam/defend their graduation thesis for free in the semester following the foreign studies. The student's nominal study period will not be extended if stipulated by the inter-university cooperation agreement (joint curricula, double degree, etc.).
+    § 8. Change of study form and curriculum, and continuation of studies
+        (1) A student has the right to change their study form based on the organization of studies.
+        (2) A student has the right to change their curriculum based on the decision of the Vice-Rector for Academic Affairs.
+        (3) To apply for a change of curriculum, the student must submit an application by the additional enrollment deadline specified in the academic calendar and a completed VÕTA application in the ÕIS to the dean's office of the faculty to which the curriculum they are applying for belongs.
+        (4) A student who has accumulated at least 30 EAP from suitable courses in the relevant curriculum by the end of their first semester of study or at least 22.5 EAP cumulatively by the end of the second or subsequent semesters for each semester studied may apply for a change of curriculum. In the case of a change of curriculum, the student will be subject to the nominal duration of the new curriculum, from which the number of semesters already used will be deducted. The dean may establish additional conditions for changing the curriculum.
+        (5) Re-enrollment is free continuation of studies in the same curriculum based on unused nominal semesters.
+        (6) Re-enrollment for free continuation of studies in the same curriculum can be applied for if the applicant:
+            1) has completed courses worth at least 30 EAP from the curriculum;
+            2) reaches the completion of the curriculum by studying 30 EAP worth of curriculum courses in each unused nominal semester;
+            3) does not have restrictions on free study arising from the admission rules for the first and second level studies of Tallinn University of Technology established by the university senate;
+            4) meets additional conditions established by the dean.
+        (7) Re-enrollment is applied for based on an application submitted to the dean's office by the additional enrollment deadline indicated in the academic calendar and a completed VÕTA application in the ÕIS.
+        (8) A former student who has been expelled due to failure to progress and non-participation in studies may apply for re-enrollment in paid studies no earlier than one semester after expulsion, and for re-enrollment in free studies no earlier than two years after expulsion.
+        (9) A former student who has been expelled due to inappropriate behavior may apply for re-enrollment in paid studies no earlier than one year after expulsion, and for re-enrollment in free studies no earlier than two years after expulsion.
+Chapter 4 
+FREE STUDIES AND REIMBURSEMENT OF STUDY COSTS
+    § 9. Free studies 
+        (1) Study costs are not reimbursed for a student who:
+            1) is enrolled in an Estonian-language study programme, studies full-time, and cumulatively meets the required study volume each semester;
+            2) is enrolled in a paid English-language study programme based on a decision of the senate for free studies, studies full-time, and cumulatively meets the required study volume each semester;
+            3) is enrolled in a paid study programme with a target scholarship, studies full-time within the nominal study period, pursuant to § 13 of the Higher Education Act;
+            4) is enrolled or transferred to a sports position during studies at Tallinn University of Technology under the admission rules for level I and II studies;
+            5) has studied abroad under the order of the dean or vice-dean of studies, and the university recognizes the studies completed abroad as at least 15 EAP for each semester of study abroad and the following semester;
+            6) studies in a paid study programme at the university with a semester fee, for the semester(s) of study abroad. 
+(2) No fee is required from a student who studies full-time under an Estonian-language study programme but has not cumulatively met the entire required study volume by the end of the semester, if the student continues studies under the same study programme and is a parent or guardian of a child under 7 years of age or a child with disabilities, or a person with moderate, severe, or profound disabilities, or a person who has partially or fully lost work capacity. The student is obliged to submit an application for exemption from reimbursement of study costs and a document proving the aforementioned circumstances to the dean's office by September 30 in the autumn semester and by February 15 in the spring semester. The student continues to study for free even if they fall into part-time studies until the part-time requirement is met, and the condition stated in this subsection applies. The student is obliged to reimburse study costs starting from the semester following the semester in which the condition stated in the application has ceased to exist, without considering previous study volume fulfillment.
+    § 10. Reimbursement of study costs for students studying for free 
+        (1) A full-time student enrolled in an Estonian-language study programme who interrupts their studies voluntarily during the semester later than 70 days from the beginning of the semester is obliged to reimburse the fee for uncompleted credits in the declared subjects as of the date of interruption of studies, according to the fee rate established by the senate for uncompleted credits, except for students mentioned in subsection 2 of § 9. 
+        (2) A full-time student enrolled in a free English-language study programme or a study programme with a target scholarship who interrupts their studies voluntarily during the semester after the deadline for submitting the semester study plan is obliged to reimburse the fee for uncompleted credits in the declared subjects as of the date of interruption of studies, according to the fee rate established by the senate for uncompleted credits.
+        (3) A full-time student enrolled in a tuition-free study programme in Estonian or English or in a targeted scholarship programme is obliged to reimburse the study costs if they have more than 6 EAPs unfulfilled from the study load by the end of the semester, for each credit point that exceeds 6 EAPs. Credit points are calculated cumulatively, considering that the study load is 30 credit points per semester and 60 credit points per academic year. The fee is required from the student during their nominal study period according to the reimbursement rate for unfulfilled credit points established by the senate, except for the unfulfilled credit points in the last semester of the nominal study period. Regarding the last semester of the nominal study period, the student is obliged to reimburse the study costs for the credit points missing from the full completion of the study programme, except for the credit points of the graduation thesis/final exam, according to the reimbursement rate for unfulfilled credit points established by the senate.
+(4) For the first semester following the nominal study period, a full-time student enrolled in a tuition-free study programme in Estonian or English is not required to reimburse study costs. Subsequently, the mentioned student will be charged a fee for the graduation thesis upon declaring the graduation thesis once, at 50% of the amount, according to the credit point reimbursement rate established by the faculty senate. 
+    § 11. Reimbursement of study costs for students studying in paid education
+        (1) A student is obliged to reimburse study costs according to the reimbursement rates established by the senate if they:
+            1) are enrolled in full-time or part-time paid education;
+            2) change their study programme during their studies and continue in paid education;
+            3) have lost the right to full-time study during their studies and are studying in part-time education. 
+        (2) The reimbursement of study costs for a student studying in paid education in an Estonian-language study programme is based on the declared credit points for the semester.
+        (3) A student is obliged to reimburse study costs in an English-language study programme:
+            1) in full-time education during the nominal period based on the semester fee regardless of the number of declared credit points corresponding to the number of semesters in the nominal study period;
+            2) after the end of the student's nominal study period based on the volume of declared credit points in the semester study plan;
+            3) in part-time education based on the volume of declared credit points in the semester study plan;
+            4) for a student who started studies based on credit point fees, based on the volume of declared credit points in the semester study plan.
+        (4) A student who has declared courses during academic leave and pays semester fees will pay their study fees based on the semester fee, while a student studying in paid education who reimburses study costs based on credit point fees will pay according to the declared credit points.
+        (5) A student who started studies with a targeted scholarship will pay for their studies in the following semesters after the end of the nominal study period based on the volume of declared credit points in the semester study plan.
+If a student is enrolled in paid education, they will not be transferred to tuition-free education during their studies. 
+    § 12. Conclusion of the study cost reimbursement agreement, invoicing and payment 
+        (1) A study cost reimbursement agreement will be concluded with a student enrolled in paid education or transferred to part-time education during their studies. This agreement is concluded between the student and the university in a form that allows for written reproduction in ÕIS. The rector approves the standard form of special conditions and general terms of the agreement. The student's use of ÕIS is limited until the agreement with the university is concluded.
+        (2) A student studying in paid education or reimbursing study costs for missing credit points is obliged to reimburse study costs according to the reimbursement rates established by the university senate. The senate establishes the reimbursement rates for each academic year by a separate decision.
+        (3) An invoice for the reimbursement of study costs (for payment) will be issued to the student based on this regulation or the study cost reimbursement agreement. The invoice for the reimbursement of study costs will be issued in ÕIS within three weeks after the declaration deadline.
+        (4) A prerequisite for allowing the defense of the graduation thesis is the payment of the invoice submitted for the graduation thesis at least five working days before the defense of the graduation thesis. 
+        (5) An invoice for the missing credits based on the cumulative performances of previous semesters will be submitted after the end of the semester in accordance with the provisions of § 10. 
+        (6) The deadline for invoice payment is ten calendar days from the date of invoice issuance. In case of delay in payment, the student will be charged a penalty of 0.06% of the unpaid amount for each delayed calendar day.
+        (7) Upon the student's application and with the dean's consent, the payment deadline for the invoice submitted for the reimbursement of study costs may be extended for up to three calendar months, but not longer than until the final deadline for contact learning of the respective semester indicated in the academic calendar.
+        (8) The claim arising from the reimbursement of study costs against the student may be transferred either fully or partially to a third party or collected through the court.
+    § 13. Target Scholarship
+        (1) The university has the right to award a non-monetary target scholarship to a full-time student enrolled in a fee-paying study programme upon matriculation, which exempts the student from paying the fee.
+        (2) The number of target scholarships per study programme is confirmed by the university senate for each academic year.
+        (3) The target scholarship is awarded according to the number of places established by the senate's decision and based on the ranking of student candidates according to the admission requirements. The target scholarship is awarded for the nominal duration of the student's studies.
+        (4) A target scholarship can be awarded to one person for studying in the same study programme only once. If a student who has received a target scholarship gives up their study place before the end date of the academic calendar specified for the educational movement, the dean may award the target scholarship to the next in line.
+        (5) The target scholarship exempts from payment if the student is studying full-time and if, by the end of the semester, no more than 6 EAPs of the study load required by the study programme from previous semesters remain unfulfilled, similarly to a student who has started studies free of charge.
+        (6) A student who has lost the right to a target scholarship is obliged to reimburse the study costs for their studies from the semester in which the right to the target scholarship was lost according to the payment rates established by the university senate.
+Chapter 5 
+EDUCATIONAL ACTIVITIES
+    § 14. Courses
+        (1) The courses studied by the student are divided into compulsory, elective, and free courses in the study programme. A compulsory course is one that must be completed to fulfill the study programme. An elective course is a course that can be chosen from the courses specified in the student's study programme. A free course is a course freely chosen by the student, allowing them to broaden their general knowledge or enhance their professional skills and knowledge.
+        (2) Up to two prerequisite courses may be established for a course.
+        (3) Special forms of the course are the graduation thesis, final exam, and internship.
+        (4) A course syllabus is prepared for the course taught in the teaching unit according to the syllabus and study programme formatting guidelines approved by the vice-rector for academic affairs.
+        (5) The teaching unit assigns a responsible lecturer for each course. The responsible lecturer coordinates the work of the lecturers teaching the course and is responsible for the proper preparation of the course syllabus.
+        (6) For each teaching semester, the teaching unit determines the lecturer(s) for the course in the timetable proposal. The teaching lecturer may be the main lecturer of the course or an adjunct lecturer.
+        (7) For the teaching semester, the main lecturer prepares an extended syllabus for the course. The extended syllabus includes the course objectives, learning outcomes, a list of topics to be covered and a brief description of the content, a list of assignments to be completed within the course, a schedule, a list of study literature, and the organization of studies, as well as assessment criteria corresponding to the selected assessment methods. The extended syllabus must be available to students in ÕIS no later than at the beginning of the teaching activities of the course.
+        (8) Courses not included in the study programmes are taught for a fee unless otherwise specified in the rector's order.
+    § 15. Study Plan
+        (1) The study plan is a list of courses declared by the student in ÕIS for the upcoming semester, including the final exam to be taken/thesis to be defended, which they commit to completing or defending. By registering with the study plan, the student enrolls in the teaching activities of the upcoming semester and determines their individual plan for completing the study programme. 
+        (2) Declaring a course means selecting a course for the study programme. The student declares the course to the main lecturer. 
+        (3) Internships are not declared in the semester study programme. 
+        (4) The graduation thesis along with the topic/final exam is declared in the study programme at the beginning of the semester. The dean may exceptionally allow the declaration of the graduation thesis along with the topic/final exam at another time during the academic year. 
+        (5) A student who has agreed with the supervisor of the graduation thesis adds the supervisor's name to the study programme. If the student does not yet have a supervisor when declaring the graduation thesis, they submit the study programme without supervisor details, filling in only the graduation thesis topic. If necessary, the student may contact the programme director to find a topic and supervisor for the graduation thesis. 
+        (6) The validity period of the final exam/graduation thesis declaration is analogous to the validity period of other course declarations.
+        (7) To be allowed to defend the graduation thesis, the student who has declared the graduation thesis must submit a defense application in ÕIS by the deadline specified in the academic calendar. If the defense application is not submitted, the result will be considered as not attended. 
+        (8) If a student does not declare courses for the upcoming semester, they submit a study programme that does not contain courses, i.e., a null declaration. 
+        (9) A student must prepare and submit a study programme for each semester of participation in studies, except when transferring to a foreign educational institution or maritime internship.
+        (10) A type study programme is prepared for the version of the curriculum, which facilitates the student's preparation of the study programme. In the type study programme, the courses of the curriculum are distributed by semesters. A timetable is prepared based on the type study programme for completing the curriculum within the nominal duration. The type study programme is prepared separately for daytime studies and session studies. The student's study programme may differ from the semester type study programme.
+        (11) The student submits the study programme by the deadline indicated in the academic calendar.
+        (12) The student selects those courses for the study programme that they wish and are able to study in the upcoming semester. Courses can be studied if the prerequisite courses indicated in the course syllabus have been completed and other prerequisites have been met. The lecturer may allow the student to study a course even without completing the prerequisite courses.
+        (13) Before declaring courses for the new semester, the student must respond to feedback questions in ÕIS, which arise from the rector's established rules for requesting and considering feedback on educational activities.
+        (14) The unit teaching the course prepares, if necessary, the rules for declaring the course, which are made available to students in ÕIS by the beginning of the declaration period.
+        (15) The student has the right to choose all courses taught at the university for their study programme. Courses not included in the curriculum are recorded in the free study module. At the discretion of the programme director, courses not included in the curriculum may be transferred to other suitable modules of the curriculum.
+        (16) The student can choose a minor module in ÕIS. A student who completes all courses belonging to a minor module of another curriculum during their studies will receive a mark in ÕIS regarding the completion of the minor. Upon completion of the minor, the minor information will be added to the academic certificate issued to the student along with the diploma. 
+        (17) A student who has not completed a course by the end of the semester can declare it again as a student free of charge once. For elective courses and free study module courses, the student may choose to withdraw from declaring and completing them.
+        (18) The lecturer may cancel a student's course declaration for justified reasons (the course is only in a paid curriculum, the course code is incorrect, prerequisite courses are not completed, limited number of places, incorrectly chosen lecturer) until the deadline indicated in the academic calendar. Exceptional cases are resolved by the programme director.
+    § 16. Internship 
+        (1) The internship as a special form of course is coordinated by the internship curator, who is the course instructor, unless otherwise specified by the internal internship regulations of the faculty. The internship curator is an advisor who recommends internship providers as needed and clarifies and specifies the requirements for the internship provider and field of activity. The internship curator prepares the internship guide, which is available in ÕIS in the same way as the extended course syllabus. The internship guide is coordinated with the programme director. The role of the internship curator in ÕIS is determined by a staff member of the dean's office appointed by the dean. The dean establishes the internal internship regulations of the faculty.
+        (2) An internship agreement may be concluded between the university, the student, and the legal entity organizing the internship. The internship assessment can be requested during the duration of the study period and for the entire volume of internship specified in the study programme at once. The internship must be assessed before the final exam or the defense of the graduation thesis. In the case of graduation as an external student, the internship assessment takes place before the defense of the graduation thesis or the admission to the final exam.
+        (3) The internship is not declared in the semester study plan. After completing the internship, the student submits an application for internship assessment in ÕIS. Other documents certifying the completion of the internship (certificates, internship report, etc.) are determined by the internal internship regulations of the faculty and are submitted according to the procedures established in the faculty. The course instructor records the internship results in ÕIS.
+        (4) Annual maritime internship takes place in study programmes related to the Maritime Safety Act.
+    § 17. Defense of the graduation thesis and completion of the final exam as an external student
+        (1) It is possible to defend the graduation thesis or complete the final exam as an external student.
+        (2) To be considered as an external student for the defense of the graduation thesis or the completion of the final exam, a written external student agreement is concluded in ÕIS based on the application submitted by the individual. The rector approves the standard form of special conditions for the mentioned agreement and the general conditions. The use of ÕIS by the external student is limited until the conclusion of the agreement with the university.
+        (3) The prerequisites for admission to the defense of the graduation thesis/final exam as an external student are fulfilled if the individual has:
+            1) the required previous education level;
+            2) completed all courses in the study programme up to the defense of the graduation thesis or the completion of the final exam;
+            3) a graduation thesis that meets the university's requirements in the case of defending the graduation thesis.
+        (4) The fulfillment of the prerequisites for admission to the defense of the graduation thesis/final exam is checked in the dean's office of the faculty managing the study programme no later than two weeks before the admission to the defense of the graduation thesis/the final exam. 
+        (5) The university may refuse to conclude the external student agreement if the individual has financial debts to the university and/or has violated academic practices as a student or external student in the last three years since submitting the application for graduation as an external student.
+        (6) To conclude the external student agreement, the applicant must submit to the dean's office of the faculty managing the study programme:
+            1) an application for the defense of the graduation thesis or the completion of the final exam;
+            2) a graduation document proving previous education;
+            3) a VÕTA application in ÕIS and the required documents, except for assessments made as a student of the same study programme at Tallinn University of Technology;
+            4) an identity document.
+        (7) The provisions of these regulations apply to the external student according to the higher education level being sought.
+Chapter 6 
+ASSESSMENTS
+    § 18. Assessment methods and assessment criteria 
+        (1) The assessment method is a way of proving the acquisition of knowledge and skills (e.g., oral or written exam or assessment, essay, report, group work, questionnaire).
+        (2) The assessment criterion describes the expected level and scope of the knowledge and skills to be assessed in the context of the respective assessment method.
+        (3) The learning outcomes of the course, assessment methods, and assessment criteria must be interconnected.
+        (4) The assessment methods, criteria, and organization for achieving the learning outcomes of the course, including the principles for determining the final grade in the case of multiple assessment methods, are determined by the lecturer in the extended syllabus. The assessment methods and criteria specified in the extended syllabus are available to the student no later than the beginning of the teaching activities in the course, and they will not be changed during the teaching semester.
+        (5) The final grade for the course may be based on a combination of separate components (e.g., homework, test, exam, pass/fail assessment) or solely on the result of the exam or pass/fail assessment at the end of the study period. If the final grade is formed partially or entirely from the results of ongoing coursework, the assessment criteria and weightings for the ongoing coursework results, including any prerequisites for assessment eligibility, are described in the extended syllabus of the respective course along with the deadlines for the performances.
+        (6) If the student has not met the prerequisites for assessment eligibility specified by the lecturer in the assessment criteria, the student will not be able to achieve a positive final result in the course.
+        (7) The university has the right to check the works submitted by the student using plagiarism detection systems.
+    § 19. Methods and Scale for Assessing the Achievement of Learning Outcomes
+        (1) Assessment may be distinguishing or non-distinguishing.
+        (2) In the case of distinguishing assessment, the student's final grade is determined based on the level of achievement of the learning outcomes according to the following scale:
+"5" ("A") – "excellent" – an outstanding and particularly broad level of achievement of learning outcomes, characterized by the free and creative use of knowledge and skills that exceeds a very good level;
+"4" ("B") – "very good" – a very good level of achievement of learning outcomes, characterized by the purposeful and creative use of knowledge and skills. Minor and non-substantial errors may occur in more specific and detailed knowledge and skills;
+"3" ("C") – "good" – a good level of achievement of learning outcomes, characterized by the purposeful use of knowledge and skills. Uncertainty and inaccuracy may manifest in more specific and detailed knowledge and skills;
+"2" ("D") – "satisfactory" – a sufficient level of achievement of learning outcomes, characterized by the use of knowledge and skills in typical situations, with deficiencies and uncertainty manifesting in exceptional situations;
+"1" ("E") – "poor" – achievement of the most important learning outcomes at the minimally acceptable level, characterized by the use of knowledge and skills in typical situations in limited ways, with significant deficiencies and uncertainty manifesting in exceptional situations;
+"0" ("F") – "fail" – the student has acquired knowledge and skills below the minimum level.
+        (3) In the case of non-distinguishing assessment, the final grade is determined by a threshold criterion, where achieving or exceeding the specified learning outcomes is assessed as sufficient with the word "passed" (A), and results below this level are assessed as insufficient with the word "not passed" (M).
+        (4) A positive result in the case of distinguishing assessment is a grade of "1"–"5", and in the case of non-distinguishing assessment, it is "A".
+    § 20. Final Grade and Weighted Average Grade
+        (1) A course is considered passed or a graduation thesis defended or final exam completed after receiving a positive result in the assessment.
+        (2) Final grades are recorded on the assessment sheet in ÕIS and are confirmed by the main lecturer teaching or supervising the course, whose name the student has declared for the course. The assessment sheet is the foundational document for recording the final grade.
+        (3) To characterize the overall success of the student, a weighted average grade (hereinafter KKH) is used, which is calculated by dividing the sum of the products of all final grades from distinguishing assessments of courses and the graduation thesis or final exam by the total number of credits.
+    § 21. Assessment Organization
+        (1) The assessment organization is based on academic practices, ensuring that assessment is fair, impartial, and supportive of the student's learning.
+        (2) The organization of student knowledge assessment is determined by the instructor. A student may use any aids or materials during the knowledge assessment only with the permission and under the conditions set by the instructor. The instructor has the right to remove a student from the knowledge assessment or not to grade the work submitted by the student if the student uses external assistance or otherwise violates academic practices. In this case, the instructor marks the result of the specific knowledge assessment or final grade as "0" (fail) or "M" (not counted).
+        (3) If the instructor marks the result of the knowledge assessment or final grade as "0" (fail) or "M" (not counted) due to a violation of academic practices by the student, the instructor enters the corresponding explanation in ÕIS. The explanation is visible to the student, the instructor, the program director, and the person(s) designated by the dean.
+        (4) When participating in the knowledge assessment, the student must present an identification document at the request of the instructor or the person replacing them.
+        (5) If an exam is held in the course, there must be at least three exam times, with at least three days between the exam times. The three proposed exam times also include the time for a retake. The results of previous exams must be available to students, and registration for the exam must be allowed at least 48 hours before the last exam takes place.
+        (6) The instructor ensures that the final grade for a written exam or a course ending with a pass/fail assessment is available to the student in ÕIS within one week after the exam or assessment takes place. The instructor informs the student of the final grade for an oral exam or a course ending with a pass/fail assessment on the day of the exam and ensures that the final grade is available in ÕIS within three working days.
+        (7) In ongoing assessment, the result of each component contributing to the final grade must be available to the student within two weeks after the deadline for the performance.
+        (8) All final grades must be entered into ÕIS within three working days from the deadline for completing the exams of the respective semester.
+        (9) The times for exams and assessments must be available to the student in ÕIS or in the course's e-support environment no later than four weeks before they take place. Registration for the exam and assessment, as well as the possible cancellation of registration, is done by the student in ÕIS or in the course's e-support environment by the deadline set by the instructor.
+        (10) The exam or assessment takes place in the language of instruction of the course.
+        (11) The times for pre-exam consultations held within the course will be announced together with the exam times.
+        (12) A student who does not appear for the exam or assessment will be marked as "did not appear" (MI) or "not counted" (M). 
+        (13) For courses declared by the student for the semester, those not completed by the final deadline for exams in the autumn semester up to two weeks after the exam deadline, and those not completed by the end of the academic year in the spring semester, which have no result, will automatically be marked as MI / M in ÕIS.
+        (14) A student has the right to improve the exam result once based on a valid declaration and only within the proposed exam times. Both a positive and a negative exam result, as well as not appearing for the exam (MI), are considered as one attempt at the exam. When calculating the final grade, the negative or positive result of the last exam taken within the exam times will be taken into account.
+        (15) The dean has the right, in justified cases and with the consent of the instructor, to extend the deadline for taking the exam and assessment based on the student's application by up to two weeks in the autumn semester and until the end of the academic year in the spring semester. During the extension period, the student may take the course exam/assessment once on the date proposed by the instructor. The results obtained during this period will be counted towards the semester's performances.
+        (16) The student has the right, in justified cases, to submit a request to the dean for the assessment of the achievement of the learning outcomes of the course by a committee.
+        (17) The student has the right to request feedback from the decision-maker regarding each of their performances within three working days from the announcement of the performance and to receive feedback within three working days from the request for feedback regarding the respective performance. 
+    § 22. Recognition of prior studies and work experience (VÕTA)
+        (1) A student may apply for VÕTA when fulfilling the study programme according to the conditions and procedures established by the university senate.
+        (2) When fulfilling the study programme, except for the graduation thesis or final exam, professional work experience and results of studies completed outside the university may be fully considered, except for the credits mentioned in subsection 3.
+        (3) In the first semester of participation in studies, at least 15 EAP worth of courses from the study programme must be completed, unless the student has only the graduation thesis to defend or the final exam to take.
+        (4) When applying for VÕTA, the submission of invoices and payment shall be carried out according to the VÕTA payment rates and payment procedures established by the vice-rector for academic affairs.
+Chapter 7 
+SUPERVISION AND DEFENSE OF THE GRADUATION THESIS, TAKING THE FINAL EXAM 
+    § 23. Formation of Defense Committees and Final Exam Committees
+        (1) The dean shall form the defense committees and final exam committees as follows:
+            1) The defense committee for applied higher education graduation theses and the final exam committee shall consist of at least three members with higher education;
+            2) The defense committee for bachelor's or master's theses and the final exam committee shall consist of at least three members with a master's degree or an equivalent qualification.
+        (2) Information about the formed defense committees shall be entered into the ÕIS at the beginning of each academic year, no later than October 15.
+        (3) If a qualification is awarded upon the defense of the graduation thesis, the composition of the defense committee must be coordinated with the qualification committee.
+    § 24. Defense of Graduation Theses and Organization of Final Exams
+        (1) Regular defenses of graduation theses and final exams shall be conducted twice a year by the deadlines specified in the academic calendar.
+        (2) The time and place of the defense and the names of the students allowed to defend shall be announced by the chairperson of the defense committee no later than three working days before the defense takes place. The dean decides on closed (with registered participants) defenses. The conditions for closed defenses and restrictions related to the publication of the graduation thesis must be considered when publishing the graduation thesis and when concluding contracts with members of the defense committee.
+        (3) Graduation theses are subject to review according to the procedure established by the dean.
+        (4) The dean may allow participation in the defense via a technical means enabling real-time two-way audio and video transmission based on a justified request.
+        (5) A defense protocol shall be drawn up regarding the result of the graduation thesis defense, which shall be signed by the chairperson of the defense committee. 
+    § 25. Supervision and Preparation of the Graduation Thesis
+        (1) The supervisor of the bachelor's, master's, and integrated study graduation thesis must have at least a master's degree or an equivalent qualification. A person with higher education and at least 5 years of work experience in the supervised field may also be a supervisor for a bachelor's thesis. The supervisor of the applied higher education graduation thesis must have at least higher education.
+        (2) A graduation thesis may have up to two supervisors – a main supervisor and a co-supervisor. The main supervisor must be in a contractual relationship with the university unless otherwise stipulated by agreements related to joint study programmes.
+        (3) If the supervisor is from outside the graduating faculty or outside the university, the graduation thesis supervisor and topic must be coordinated with the programme director before starting to write the graduation thesis.
+        (4) The procedure for formatting graduation theses and the requirements for the works shall be established by the dean.
+        (5) The graduation thesis shall be prepared in the language of instruction specified in the study programme; a thesis in Estonian must include an English summary. In the case of an Estonian-language study programme, the graduation thesis may also be prepared in English by agreement between the student and the supervisor, which must include an Estonian summary.
+        (6) A student wishing to defend their graduation thesis must submit a properly formatted graduation thesis by the deadline, including a simple license. If access restrictions have been imposed on the graduation thesis, the student must also submit a brief summary of the thesis in addition to the above. The procedure for the publication and preservation of graduation theses shall be established by the rector.
+    § 26. Preconditions for Admission to the Graduation Thesis Defense and Final Exam
+        (1) The prerequisite for admission to the defense of the graduation thesis and the final exam is that the results of the courses corresponding to the study programme are entered in the ÕIS no later than three working days before the deadline for the defense of the graduation thesis or the final exam. The study programme is considered fulfilled when the credits and modules specified in the study programme are completed. An exception is the free study module, which may be underfilled at the expense of the overfilling of other modules, provided that the total volume of the study programme is fulfilled. In the case of a study programme with multiple majors, the study programme must be fulfilled in at least one major.
+        (2) Only students who have met the prerequisites and are allowed to defend will be registered for the defense of the graduation thesis and added to the defense protocol.
+        (3) A student may request during the verification of the fulfillment of the prerequisite for the defense of the graduation thesis or final exam:
+            1) with the consent of the programme director, the transfer of suitable courses for fulfilling the study programme from one module to another;
+            2) the transfer of a completed course from a free study module or elective courses from other modules to extracurricular courses. In this case, those exam grades will not be considered in the calculation of the weighted average grade, and those courses will not be recorded on the academic transcript.
+        (4) Additional prerequisites for the admission of a student and an external student to the defense of the graduation thesis or final exam are:
+            1) absence of debt in the reimbursement of study costs;
+            2) in the case of a preliminary defense, a positive result of the preliminary defense.
+    § 27. Plagiarism Check of Graduation Theses
+        (1) A person designated by the chair of the defense committee or the secretary of the defense committee checks the graduation theses for plagiarism using a plagiarism detection system before the defense, adding the graduation thesis to the relevant database.
+        (2) The chair of the defense committee or the persons designated by him/her decide based on the results obtained through plagiarism detection systems whether plagiarism (violation of academic norms) has occurred in the graduation thesis.
+        (3) If plagiarism has occurred in the graduation thesis, the chair of the defense committee has the right to deny the student admission to the defense. If the faculty has established a procedure for handling violations of academic norms and misconduct, the chair of the defense committee is obliged to inform about the violation of academic norms accordingly. If the aforementioned procedure is not established in the faculty, the chair of the defense committee will inform the dean about the violation of academic norms.
+    § 28. Defense of Graduation Theses
+        (1) A student wishing to defend their graduation thesis must submit a defense application by the deadline specified in the academic calendar, which includes the original language of the graduation thesis, the title in Estonian and English, and the name(s) of the supervisor(s), as well as the CERCS classifier(s) for second-cycle students.
+        (2) The submitted defense application is confirmed by the main supervisor by the deadline specified in the academic calendar, thereby confirming the title of the graduation thesis and its eligibility for defense.
+        (3) The chair of the defense committee may deny admission to the defense if the thesis does not meet the requirements set for graduation theses.
+        (4) The dean's office confirms the fulfillment of the prerequisites for admission to the defense of the graduation thesis on the defense application according to § 12 subsection 4 and § 26.
+        (5) The procedure for the defense of graduation theses is established by the dean.
+        (6) The main stages of the defense procedure are:
+            1) introduction of the documents submitted for defense;
+            2) presentation by the author of the graduation thesis;
+            3) hearing of the review and answering questions from the reviewer if the graduation thesis is subject to review;
+            4) answering questions from the members of the defense committee;
+            5) general discussion (questions may be asked and opinions expressed by all attendees);
+            6) hearing the opinion of the supervisor;
+            7) making a decision and documenting the result of the defense in the defense protocol. 
+        (7) The defense committee is quorate if at least three members specified in § 23 subsection 1 point 1 or 2 participate in the defense.
+        (8) The defense committee evaluates graduation theses and their defense based on the assessment criteria established for the graduation thesis. All positive grades indicate a successful defense of the graduation thesis.
+        (9) The result of the defense of the graduation thesis will be entered in the ÕIS no later than the next working day after the defense takes place.
+        (10) In the case of a defense grade of "0", it is possible to defend the graduation thesis again under the conditions set by the defense committee (to require the enhancement of the existing graduation thesis, submission of a new graduation thesis, etc.).
+    § 29. Final Exam
+        (1) The final exam committee shall determine at least one time for the final exam during the study semester and announce it along with the location of the final exam no later than ten calendar days before the final exam.
+        (2) A record of students who have declared the final exam and met the prerequisites for admission to the final exam shall be prepared in the dean's office.
+        (3) The procedure for conducting the final exam shall be determined by the chairperson of the final exam committee. The final exam committee is quorate if at least three members referred to in § 23 subsection 1 points 1 or 2 participate in the assessment.
+        (4) A student who received a grade of "0" on the final exam or did not appear for the exam must declare the final exam again. In justified cases, the chairperson of the final exam committee has the right to allow a student who received a grade of "0" or did not appear for the final exam to take the final exam before the validity period of the declaration expires, based on the student's application. 
+        (5) The result of the final exam shall be entered into ÕIS no later than five working days after the final exam takes place.
+Chapter 8 
+ACADEMIC LEAVE AND EXMATRICULATION
+    § 30. Academic Leave
+        (1) Academic leave is the release of a student from studies at their request for one or more full semesters, except in the case of military or alternative service. A semester spent on academic leave is not counted as a studied semester.
+        (2) A student may be on academic leave at their own request for up to two semesters during the nominal study period. In addition, a student may be on academic leave for the following reasons:
+            1) for health reasons for up to four semesters;
+            2) in the case of military or alternative service for two semesters until the beginning of the next semester;
+            3) for child care until the child reaches three years of age.
+        (3) Academic leave and its interruption before the end date of the academic leave must be requested by submitting an application in ÕIS, and it will be formalized by the organization of studies. If academic leave is interrupted during the semester, the corresponding semester is considered a studied semester.
+        (4) Students may go on academic leave at their own request starting from the second semester of participation in studies. Applications can be submitted until the deadline specified in the academic calendar.
+        (5) A student is allowed to take academic leave at any time during the academic year for the fulfillment of military or alternative service obligations and for child care. When remaining on academic leave for military or alternative service, the student must submit a notice of being called to military or alternative service; for child care, the student must submit a birth certificate or a document issued by the relevant authority of a foreign country, which has been legalized or apostilled according to the regulations in force in the Republic of Estonia.
+        (6) For health reasons, a student is allowed to take academic leave at any time during the semester, but no later than two working days before the end of the semester. If the application is submitted before the end of the mid-semester, the student is allowed to take academic leave for one or more semesters; if the application is submitted after the mid-semester, academic leave is allowed for no less than two consecutive semesters. When applying for academic leave for health reasons, the student must submit a medical certificate with a doctor's recommendation for academic leave.
+        (7) A student on academic leave for health reasons cannot interrupt their leave to continue studies, except for completing studies or if the student has submitted an application for academic leave for two semesters at once before the mid-semester end date specified in the academic calendar. In the latter case, the student may interrupt academic leave before the beginning of the second semester taken for two semesters.
+        (8) The additional documents referred to in subsections 5 and 6 of this paragraph must be attached to the application in ÕIS.
+        (9) When submitting an application for academic leave, the student has the right to cancel the declaration in ÕIS. Final grades entered in ÕIS before the application is submitted remain valid.
+        (10) At their own request and for health reasons, students on academic leave may submit courses in the study programme during one semester, except for the graduation thesis/final exam, and participate in educational activities up to 18 EAP. A person with a moderate, severe, or profound disability, a parent or guardian of a child under 3 years of age or a child with a disability, and a student who is on academic leave due to completing time or alternative service has the right to complete the study programme without restrictions, except for the graduation thesis/final exam. 
+    § 31.  Exmatriculation
+        (1) A student shall be exmatriculated in the following cases:
+            1) upon graduation from the university upon full completion of the study programme;
+            2) at the student's own request;
+            3) at the university's initiative (due to lack of progress, non-participation in studies, non-attendance in classes, inappropriate behavior, violation of academic norms specified in § 33, violation of restrictions to prevent the spread of infectious diseases, failure to pay for study costs, closure of the study programme, and in the event of the student's death).
+        (2) A student shall be exmatriculated in connection with the completion of the study programme and the issuance of a diploma if they have fully completed the study programme.
+        (3) A student shall be exmatriculated at their own request if they have submitted a relevant application in ÕIS.
+        (4) A student shall be exmatriculated due to lack of progress if they:
+            1) have accumulated less than 15 EAP from their study programme courses during the first semester of participation in studies, unless the dean has allowed them to complete fewer courses;
+            2) have not met the part-time study requirement by the end of the academic year;
+            3) have received a negative grade twice during the defense of the graduation thesis/final exam.
+        (5) A student, except for those on academic leave, those participating in maritime internships, or those studying as exchange students, shall be exmatriculated due to non-participation in studies if they have not:
+            1) submitted the study programme by the deadline set in the academic calendar;
+            2) declared their study programme courses for at least 15 EAP by the deadline set in the academic calendar during the first semester of participation in studies, unless the dean has allowed them to declare fewer courses;
+            3) physically appeared for counseling under the provisions of § 34 (5);
+        (6) A student, except for those on academic leave, shall be exmatriculated due to non-attendance in classes if they have not submitted the study programme during the first semester of participation in studies.
+        (7) A student shall be exmatriculated in case of failure to cover study costs.
+        (8) A student shall be exmatriculated in case of closure of the study programme if they have not submitted an application for transfer to another study programme by the specified deadline.
+        (9) Due to inappropriate behavior of the student, violation of academic norms, or violation of restrictions established to prevent the spread of infectious diseases, the decision to exmatriculate the student shall be made by the vice-rector for academic affairs based on the dean's proposal, having heard the opinion of the student representation, in the following cases:
+            1) upon the entry into force of a conviction for a deliberately committed crime;
+            2) in case of document forgery or submission of false information;
+            3) in case of serious violation of generally accepted behavioral norms;
+            4) in case of violation of academic practices;
+            5) in case of violation of national restrictions or measures (self-isolation/quarantine, testing) established to prevent the spread of infectious diseases or failure to comply with or improper compliance with rules established by the university to prevent the disease.
+        (10) A student shall be exmatriculated in the event of death.
+        (11) The student shall be informed about exmatriculation under paragraphs 4−9 of this section in ÕIS.
+    § 32.  Academic degrees and issuance of graduation documents
+        (1) The academic degrees of the first and second levels of higher education are the bachelor's degree and the master's degree.
+        (2) A graduate of the university shall be awarded an academic degree in accordance with the Higher Education Standard and the order of the Minister of Education and Research regarding the rights to higher education.
+        (3) A diploma and an academic transcript in Estonian and English (diploma supplement) will be issued to a student who is removed from the student register due to the completion of the study programme in full, or to an external student who has completed the study programme, in accordance with the Higher Education Act and the resulting regulation of the Minister of Education and Research.
+        (4) Diplomas and their accompanying academic transcripts are issued based on the order of the prorector. The dean's office formalizes the order regarding the completion of studies and the awarding of degrees upon completion of bachelor's and master's studies. The name of the study programme or major may be added in parentheses to the diploma certificate under the title of the master's degree.
+        (5) A diploma with honors (cum laude) is awarded to a student of applied higher education, bachelor's studies, master's studies, or integrated studies:
+            1) who has completed the study programme in full;
+            2) who defended their graduation thesis or passed the final exam with a grade of '5';
+            3) whose weighted average grade is 4.600 or higher, taking into account all grades that are recorded on the academic transcript.
+        (6) The date of diploma issuance is the date indicated by the prorector in the order upon the student's expulsion after the full completion of the study programme.
+        (7) The formal presentation of graduation documents takes place during the graduation ceremony. Graduation ceremonies are held at the times specified in the academic calendar.
+        (8) In the case of international double degrees, the procedure and conditions for defending graduation theses are agreed upon in a contract, taking into account the provisions set forth in these regulations.
+Chapter 9 
+VIOLATION OF ACADEMIC STANDARDS
+    § 33. Violation of Academic Standards 
+        (1) The following are considered violations of academic standards:
+            1) the use of auxiliary materials during knowledge assessment, if the instructor has not explicitly permitted the use of such materials; 
+            2) the use of any other external assistance during knowledge assessment (dictation, copying, copying homework, using study aid forums, purchasing works, etc.) or violations of examination regulations by the student; 
+            3) plagiarism, i.e., submitting someone else's written work under one's own name or extensively rephrasing, summarizing, or quoting someone else's work without proper academic citation; 
+            4) resubmitting one's own work if it has previously been considered in the formation of the final grade; 
+            5) participating in the assessment on behalf of another student or allowing another person to participate in the assessment on one's behalf; 
+            6) maliciously making assessed works public; 
+            7) knowingly submitting false data (false information) in one's works, applications (including VÕTA), etc.; 
+            8) damaging the university's reputation, which includes giving unjustified negative evaluations about the university, mediating the university's offered learning opportunities or services for personal gain without coordination with the university, or preparing and distributing materials promoting the university or other activities that cause financial or reputational harm to the university; 
+            9) other violations arising from the academic ethics code established by the senate. 
+        (2) If a student violates academic standards or generally accepted behavioral norms, the dean has the right, depending on the severity of the violation: 
+            1) to issue a reprimand to the student; 
+            2) to submit a proposal for the student's expulsion to the vice-rector for academic affairs; 
+            3) to terminate the contract with the external student exceptionally. 
+        (3) The dean may establish a procedure for handling violations of academic standards and inappropriate behavior within the faculty.
+Chapter 10  
+OTHER PROVISIONS
+    § 34. Notification and Consultation
+        (1) The university sends official notices and orders regarding academic work via ÕIS. Notices sent via ÕIS are considered delivered to the student after three days have passed since the notice was sent. Instructors may also use other available communication channels to convey informative content within the course, notifying students in advance.
+        (2) A message sent to the student's email address created by the university is considered delivered and received by the student if three days have passed since sending.
+        (3) In case of changes to contact details, the student must promptly update the new information in ÕIS.
+        (4) The student has the right to contact the faculty, student representative body, academic department, and other structural units for information and advice.
+        (5) An international student is required to participate in counseling when summoned by an employee of the university's academic department.
+(6) The student is guaranteed access to ÕIS from the moment of enrollment throughout the entire study period and for one hundred days after expulsion.
+Chapter 11 
+DISPUTING DECISIONS RELATED TO EDUCATIONAL ACTIVITIES
+    § 35. Disputing decisions related to the graduation thesis and final exam
+        (1) The student has the right to submit a complaint to the decision-maker regarding decisions related to the assessment of the graduation thesis/final exam within three working days from the notification of the decision regarding the assessment of the graduation thesis/final exam. 
+        (2) Any person, including the student, may dispute the defense results if the data presented in the graduation thesis does not correspond to reality or if another person's graduation thesis or part thereof or any other copyrighted work or part thereof has been submitted as the graduation thesis. 
+        (3) A written or oral complaint must be submitted to the Vice-Rector for Academic Affairs within thirty calendar days from the date of becoming aware of the alleged violation. An oral complaint will be recorded, and the complainant's signature will be taken.
+        (4) The Vice-Rector for Academic Affairs will form an independent committee to review the complaint. The committee will submit a reasoned opinion to the Vice-Rector for Academic Affairs within twenty calendar days from the date of the complaint submission.
+        (5) Based on the committee's opinion, the Vice-Rector for Academic Affairs will make one of the following decisions:
+            1) declare the decision to award the academic degree and diploma invalid;
+            2) dismiss the complaint.
+        (6) In the case of declaring the academic degree and diploma invalid, the Vice-Rector for Academic Affairs will decide the following:
+            1) to allow the graduation thesis to be defended again;
+            2) to allow the submission of a new graduation thesis for defense;
+            3) to expel the student due to inappropriate behavior.
+        (7) If the student was expelled in connection with the fulfillment of the study programme and the awarding of the diploma before the decision specified in point 3 of subsection 6 of this paragraph, the Vice-Rector for Academic Affairs will declare the expulsion in connection with the fulfillment of the study programme and the awarding of the diploma invalid, and the student will be expelled due to inappropriate behavior.
+        (8) The decision to declare the academic degree and diploma invalid will be made public.
+    § 36. Disputing other educational administrative decisions
+(1) The student has the right to submit a written complaint to the decision-maker regarding other educational administrative decisions within ten working days from the notification of the decision. The student's complaint must be responded to within three working days from the receipt of the complaint. 
+        (2) If the complaint is dismissed, the student may submit a written signed appeal to the dean within thirty calendar days from becoming aware of the decision. The dean will respond to the appeal within ten calendar days from the submission of the appeal.
+        (3) The dean may extend the deadline for responding to the appeal by up to thirty calendar days, notifying the complainant through ÕIS or by email.
+        (4) If the complaint concerns assessment, the dean has the right, in justified cases, to form a committee to assess the achievement of the learning outcomes of the course to ensure the objectivity of the assessment. The committee will make a decision by consensus.
+    § 37. Decision on the complaint
+The decision on the complaint will be documented in writing and sent to the complainant via ÕIS or email or handed over against a signature.
+Chapter 12 
+TRANSITIONAL PROVISIONS
+    § 38. Invalidating regulations
+The regulation no. 4 "Regulation on Educational Organization" of the Senate of Tallinn University of Technology dated 20.05.2025 is declared invalid. 
+    § 39. Application of § 10 subsections 1 and 2 of the regulation
+The regulation on the reimbursement of study costs specified in § 10 subsections 1 and 2 of the regulation will apply from the 2024/2025 academic year to students enrolled in higher education institutions and to students enrolled in higher education institutions before the 2024/2025 academic year starting from the 2027/2028 academic year.
+    § 40. Submission of the study programme for students conscripted into active or alternative service in February 2027
+A student conscripted into active or alternative service in February 2027 has the right to submit the study programme within one week after the end of active or alternative service. 
+    § 41. The competence of the directors of Kuressaare College and Virumaa College in fulfilling the rights and obligations of the dean
+The directors of Kuressaare College and Virumaa College exercise the rights and obligations of the dean in their respective college to the extent specified in these regulations.
+    § 42. Entry into force of the regulation
+        (1) It shall be applied retroactively from 21.05.2026.
+        (2) Subsection 3 of § 21 of the regulation shall enter into force on 31.08.2026.
+        (3) § 41 of the regulation shall enter into force on 01.08.2026.
+

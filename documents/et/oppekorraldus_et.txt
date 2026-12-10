@@ -1,0 +1,412 @@
+ALGTEKST-TERVIKTEKST
+Kehtestatud Tallinna Tehnikaülikooli senati 19.05.2026 määrusega nr 4
+Redaktsiooni jõustumise kuupäev: 21.05.2026. Määruse § 21 lõige 3 jõustub 31.08.2026. a. Määruse § 41 jõustub 01.08.2026. a.
+	
+Õppekorralduse eeskiri
+Määrus kehtestatakse kõrgharidusseaduse § 3 lõike 6 ja Tallinna Tehnikaülikooli seaduse § 5 lõike 3 punkti 1 alusel.
+1. peatükk 
+ÜLDSÄTTED
+    § 1.  Ülesanne
+        (1) Õppekorralduse eeskiri (edaspidi eeskiri) reguleerib Tallinna Tehnikaülikoolis (edaspidi ülikool) tasemeõppe korraldust I ja II kõrgharidusastmel. Doktoriõppele kohaldatakse eeskirja sätteid niivõrd, kuivõrd ülikooli muudest õigusaktidest ei tulene teisiti. 
+        (2) Eeskiri on üldkorraldus, mille järgimine on kohustuslik kõigile õppetöö osalistele. Eeskirja eesmärk on tagada õppurite võrdne kohtlemine ja õppetöö korraldamise läbipaistvus.
+    § 2.  Õppekorralduse üldised alused
+        (1) Õppetöö toimub õppekavade alusel. Tasemeõppe õppekavade ülesehitus, koostamise, avamise, muutmise ja sulgemise tingimused ning kord on sätestatud ülikooli senati kehtestatud õppekava statuudis.
+        (2) Õppetöö toimub eesti ja inglise keeles. Eestikeelsel õppekaval toimub õpe eesti keeles vähemalt 60% ulatuses. Ingliskeelsel õppekaval on eesti keele ja kultuuri õpet vähemalt 6 EAP mahus.
+        (3) Korralduslikult toimub õpe päevaõppe ja sessioonõppe õppevormis. Päevaõpe on õppevorm, kus õppimine on üliõpilase põhitegevus ja õppetöö on korraldatud peamiselt tööpäevadel. Sessioonõpe on õppevorm, mille puhul õppetöö toimub sessiooniti, tsüklitena ja/või nädalavahetusel ning rõhk on üliõpilase iseseisval tööl.
+        (4) Õppetöö toimub kontaktõppe, praktika ja iseseisva tööna. Kontaktõpe on õppetöö loengu, praktikumi ja harjutustunni formaadis.
+        (5) Meresõiduohutuse seadusega seotud õppekavadel õppivatele üliõpilastele on õppetöös osalemine kohustuslik kogu õppeperioodi vältel.
+        (6) Õppeinfosüsteem (edaspidi ÕIS) on ülikooli ametlik õppekorraldusinfo vahetuskeskkond. Rektor kehtestab ÕIS-i andmete (sh isikuandmete) töötlemise eesmärgid, andmete koosseisu, andmete töötlemise korra ja viisi ning andmevahetuse kolmandate isikutega.
+        (7) Õppekorralduse ja -tegevuse kvaliteedi tagamise eesmärgil küsitakse üliõpilastelt tagasisidet. Õppetegevuse tagasiside küsimise ja arvestamise eeskirja kehtestab rektor.
+        (8) Ülikool töötleb õppetegevuse läbiviimiseks ja õppega seotud tugiteenuste osutamiseks isikuandmeid vastavalt rektori kehtestatud isikuandmete töötlemise ja kaitse korrale.
+        (9) Kui eeskirja ja ingliskeelse tõlke sätete vahel ilmnevad vastuolud, lähtutakse eeskirja sätetest.
+        (10) Ühisõppekavade ja topeltkraadikavade õppekorralduse erisused sätestatakse kõrgkoolide vahel sõlmitavas koostöölepingus.
+    § 3.  Akadeemiline kalender
+        (1) Ülikoolis toimuva õppetöö ajalise arvestuse ühik on õppeaasta, mis koosneb kahest 20-nädalasest semestrist (sügis- ja kevadsemester). Iga semester sisaldab üldjuhul kuni 16 nädalat tunniplaanijärgset õppetööd. Õppesemester on jagatud kaheks poolsemestriks. Semestrite algus ja lõpp ning muud õppetegevuse olulised tähtajad määratakse kuupäevaliselt kindlaks iga õppeaasta akadeemilises kalendris, mille kehtestab rektor.
+        (2) Sügissemestrile eelneval nädalal (eelnädalal) toimuvad esimese õppeaasta üliõpilastele ülikooli ja õppekorraldust tutvustavad loengud. Sügissemestri hulka ei arvestata jõuluvaheaja nädalat.
+        (3) Dekaan võib vajadusel kehtestada teaduskonnas täiendavad akadeemilised tähtajad kooskõlas akadeemilise kalendriga.
+    § 4.  Õppurid
+        (1) Õppurid on üliõpilased, külalisüliõpilased, väliskülalisüliõpilased, eksternid ja täiendusõppijad.
+        (2) Üliõpilane on ülikooli kõrgharidustaseme õppesse immatrikuleeritud isik.
+        (3) Külalisüliõpilane on ülikooli immatrikuleeritud üliõpilane, kes õpib teises kõrgkoolis Eestis või välisriigis või sooritab praktikat välisriigis dekaani korralduse alusel piiratud perioodil, või mõne teise Eesti kõrgkooli  üliõpilane, kes arvatakse ülikooli  õppima õppeprorektori korralduse alusel piiratud perioodil. Väliskülalisüliõpilane on isik, kes on immatrikuleeritud välisriigi kõrgkooli ja kes õpib või sooritab praktikat ülikoolis õppeprorektori korralduse alusel piiratud perioodil.
+        (4) Ekstern on isik, kellel on võimalik kaitsta lõputööd või sooritada lõpueksamit. Eksterniga sõlmitakse leping üheks semestriks, teda ei immatrikuleerita ja tal ei ole üliõpilase staatust. 
+        (5) Täiendusõppija on isik, kes õpib mitteformaalõppe õppekava alusel täienduskoolitusel, mikrokraadi- või mikrokvalifikatsiooniõppes või formaalõppe õppekavade õppeaineid läbides avatud õppes. Täiendusõppija staatus ja õppekorraldus on sätestatud ülikooli senati kehtestatud täienduskoolituse eeskirjas. 
+        (6) Käesolevat eeskirja kohaldatakse külalisüliõpilasele, väliskülalisüliõpilasele, eksternile ja täiendusõppijale niivõrd, kuivõrd ülikooli muudest õigusaktidest ei tulene teisiti.
+2. peatükk 
+ÕPPEKAVA TÄITMINE, ÕPPEAEG, ÕPPEKOORMUS, ÕPPEMAHT
+    § 5.  Õppekava täitmine ja õppeaeg
+        (1) Üliõpilasel on kohustus täita õppekava, lähtuda õppetöös akadeemilise eetika põhimõtetest ja õppekomisjoni poolt heaks kiidetud õppimise ja õpetamise heast tavast. 
+        (2) Õppekava loetakse täidetuks, kui üliõpilane on läbinud õppekavas ette nähtud õppeained ja praktika, sh sooritanud lõpueksami või kaitsnud lõputöö, täitnud õppekavas ette nähtud moodulid, sh moodulite erinevad osad ning kogunud õppekavas ette nähtud hulgal ainepunkte.
+        (3) Õppekava nominaalkestus on õppekavaga määratud õppeaeg õppeaastates, mis kulub selle õppekava täitmiseks arvestusega 60 Euroopa ainepunktisüsteemi ainepunkti (edaspidi EAP) ühe õppeaasta kohta, 30 EAP-d semestri kohta. Üks EAP vastab arvestuslikult 26 tunnile õppija õppetööle.
+        (4) Üliõpilase nominaalne õppeaeg vastab üldjuhul õppekava nominaalkestusele. Üliõpilase nominaalne õppeaeg pikeneb: 
+            1) akadeemilisel puhkusel viibitud aja võrra; 
+            2) semestri võrra, mille jooksul üliõpilane õppis välisriigis ja mille jooksul läbitud õpinguid arvestab ülikool vähemalt 15 EAP ulatuses; 
+            3) üliõpilasel, kelle eesti keele kui õppekeele oskus ei vasta kõrgharidustasemel õppimiseks esitatavatele nõuetele ja ta on määratud õppetöö korraldusega riigikeele süvaõppesse, pikeneb nominaalne õppeaeg semestri võrra, senati kehtestatud Tallinna Tehnikaülikooli keelepoliitika alusel ja tingimustel; 
+            4) üliõpilasel, kelle õppekavajärgse meresõidupraktika kestus on pikem kui kuus kuud, praktika kestuse võrra.
+        (5) Üliõpilasele eraldatakse immatrikuleerimisel õppe ajaliseks arvestamiseks ÕIS-is õppekava nominaalkestusest lähtuv semestrite limiit (edaspidi SEL). Üliõpilasele eraldatud SEL väheneb ühe võrra pärast üliõpilase iga õpitud semestrit. SEL ei vähene üliõpilase nominaalse õppeaja pikenemisel käesoleva paragrahvi lõikes 4 toodud juhtudel ja tingimustel. 
+        (6) Juhul kui üliõpilane ei ole nominaalse õppeaja viimase semestri lõpuks oma õppekava täies mahus täitnud, jätkab üliõpilane oma õppekaval õppimist (õppeaja pikenemine), kuni ta täidab vähemalt osakoormusega õppimise nõuet või kuni kohaldub mõni säte eeskirja §-st 31 üliõpilase eksmatrikuleerimiseks. 
+        (7) Õppekava täitmisel arvestab ülikool varasemaid õpinguid ja töökogemust (edaspidi VÕTA) vastavalt ülikooli senati kehtestatud varasemate õpingute ja töökogemuse arvestamise eeskirjale.
+        (8) Üliõpilasel on õigus lõpetada ülikool õppekava selle versiooni alusel, mille alusel ta õppima asus, kui tema õpingute algusest ei ole möödunud õppekava nominaalkestusele lisaks rohkem kui kaks aastat.
+    § 6.  Õppekoormus ja õppemaht
+        (1) Ülikoolis toimub õpe täiskoormusega ja osakoormusega. Üliõpilane otsustab ülikooli astudes, kas ta õpib esimesel õppeaastal täis- või osakoormusega, v.a juhul kui õppekava alusel saab õppida ainult täiskoormusega või ainult osakoormusega. Üliõpilase valitud koormus määratakse talle ülikooli immatrikuleerimise või taasimmatrikuleerimise õppeprorektori korraldusega.
+        (2) Täiskoormusega õppes peab üliõpilane koguma iga õppeaasta lõpuks kumulatiivselt oma õppekava täitmiseks sobivatest õppeainetest vähemalt 22,5 EAP-d iga õppetööst osavõetud semestri kohta alates viimasest immatrikuleerimisest. 
+        (3) Osakoormusega õppes peab üliõpilane koguma iga õppeaasta lõpuks kumulatiivselt oma õppekava täitmiseks sobivatest õppeainetest 15–22 EAP-d iga õppetööst osavõetud semestri kohta alates viimasest immatrikuleerimisest. 
+        (4) Õppekoormuse arvutamise aluseks on õppekava kohaselt täitmisele kuuluv õppemaht ainepunktides üliõpilase õpitud semestrite kohta.  
+        (5) Õppemahuks loetakse semestri jooksul sooritatud õppekavas ettenähtud õppeaine ning VÕTA taotluse alusel arvestatud mahtu ainepunktides. Õppekava kohaselt täitmisele kuuluva õppemahu hulka arvestatakse ka vabaõppe moodulisse valitud õppeained, kuid mitte rohkem kui õppekavas ette nähtud vabaõppemooduli mahus. 
+        (6)  Õppekava täitmise nominaalmaht iga õpitud semestri kohta on 30 EAP-d, nominaalmahtu arvestatakse kumulatiivselt. 
+        (7) Tasuta õppival üliõpilasel on tasuta õppimiseks täitmisele kuuluv õppemaht 30 EAP-d iga õpitud semestri kohta.  Ainepunkte arvestatakse kogu läbitud nominaalse õppeaja kohta kumulatiivselt ja lubatud puudujääk, mille ulatuses õppekulusid hüvitama ei pea, on õpitud semestrite peale kokku 6 EAP-d. 
+        (8) Välisriigi kõrgkoolis õppides peab tasuta õppiv üliõpilane õppe nominaalmahu täitmiseks sooritama oma õppekavasse sobivaid õppeaineid vähemalt 15 EAP-d semestris. Välisriigis õppimisele järgneval semestril peab üliõpilane sooritama aineid sellises mahus, et välisriigis õpitud semestri ja sellele järgneva semestri ainepunktide summa tema õppekavasse sobivatest ainetest oleks vähemalt 30 EAP-d. Ainepunktide arvestus toimub kumulatiivselt.
+        (9) Täitmisele kuuluva 30 EAP mahu hulka arvestatakse järgmiste soorituste maht EAP-des: 
+            1) õppekava täitmiseks ette nähtud mahus sooritatud praktika, kohustuslikud ja valikained;
+            2) õppekava täitmiseks ette nähtud mahus sooritatud vabaained;
+            3) moodulis ette nähtud valikainete mahule lisaks sooritatud valikained;
+            4) välisõppes sooritatud ja programmijuhi poolt eelnevalt kooskõlastatud välisriigi kõrgkooli õppeained välisriigi kõrgkooli ainepunktide mahus, EAP-deks ümberarvestatuna;
+            5) VÕTA-ga õppekava täitmiseks arvestatud õppeained.
+        (10) Iga õppeaasta lõpul arvestab ülikool kumulatiivselt üliõpilase kogu eelneva õppeaja õppemahu täitmise alusel üliõpilase õppekoormuse järgmiseks õppeaastaks. Õppekoormuse muutmise aluseks on õppetöö korraldus.
+        (11) Õppekoormuse muutmisel:
+            1) täiskoormusega õppe nõudeid mittetäitnud üliõpilane viiakse üle osakoormusega õppesse; 
+            2) osakoormusega õppes õppinud üliõpilane, kes on täitnud täiskoormusega õppe nõude, viiakse üle täiskoormusega õppesse, välja arvatud juhul kui üliõpilane on immatrikuleeritud õppekavale, kus on lubatud üksnes osakoormusega õpe; 
+            3) osakoormuse õppe nõudeid mittetäitnud üliõpilane eksmatrikuleeritakse edasijõudmatuse tõttu käesoleva eeskirja § 31 lõike 4 punkti 2 alusel. 
+        (12) Üliõpilane peab esimesel õppetööst osavõtu semestril sõltumata valitud õppekoormusest ja VÕTA-ga arvestatud ainepunktidest deklareerima ja sooritama oma õppekava õppeaineid vähemalt 15 EAP mahus. Õppekava õppeainete hulka arvatakse ka vabaõppe moodulisse valitud õppeained, kuid mitte rohkem õppekavas ette nähtud vabaõppemooduli mahust. Põhjendatud juhtudel on dekaanil õigus üliõpilase avalduse alusel lubada deklareerida ja sooritada nõutust vähem õppeaineid.
+        (13) Meresõiduohutuse seadusega seotud õppekava alusel õppiv üliõpilane peab sooritama aastase meresõidupraktika alguseks kõik eelnenud semestrite tüüpõpingukava õppeained ja praktikad.
+3. peatükk 
+KÜLALISÜLIÕPILASENA ÕPPIMINE, ÕPPEOVORMI JA ÕPPEKAVA VAHETUS NING ÕPINGUTE JÄTKAMINE
+    § 7.  Külalisüliõpilasena õppimine Eestis ja välisriigis
+        (1) Üliõpilasel on võimalik õpingute ajal õppida külalisüliõpilasena Eesti teises kõrgkoolis, väliskõrgkoolis või sooritada välispraktika  vastavalt õppeprorektori  kehtestatud külalisüliõpilaseks kandideerimise korrale.
+        (2) Väliskõrgkooli õppima siirdunud üliõpilase nominaalne õppeaeg pikeneb iga väliskõrgkoolis viibitud semestri võrra, kui väliskõrgkoolis sooritatud õppeaineid arvestatakse üliõpilase õppekava täitmisel vähemalt 15 EAP mahus semestri kohta. Nominaalse õppeaja pikenemine toimub pärast väliskõrgkoolis õppimise aja lõppu kui üliõpilase poolt esitatud VÕTA taotlus on rahuldatud. Kui selgub, et nominaalse õppeaja pikenemise tingimused ei ole täidetud, pikenemist ei toimu. 
+        (3) Välisriiki praktikale siirdunud üliõpilase nominaalne õppeaeg pikeneb semestri võrra, kui semestri jooksul sooritatud praktikat arvestatakse üliõpilase õppekava täitmisel vähemalt 15 EAP mahus. Nominaalse õppeaja pikenemine toimub pärast praktika aine tulemuse kandmist ÕIS-i. Kui selgub, et nominaalse õppeaja pikenemise tingimused ei ole täidetud, pikenemist ei toimu.
+(4) Peale nominaalse õppeaja lõppu või akadeemilise puhkuse semestril välismaale õppima siirdunud üliõpilase nominaalne õppeaeg väliskõrgkoolis viibitud semestrite võrra ei pikene. Kui tasuta õppiv üliõpilane siirdub välisõppesse esimesel nominaalajale järgneval semestril ning ei soorita sama semestri lõpus lõpueksamit/ei kaitse lõputööd, aga sooritab välisõppes vähemalt 15 EAP mahus aineid ja taotleb nende arvestamist õppekavasse, siis saab ta välisõppele järgneval semestril sooritada lõpueksami/kaitsta lõputöö tasuta. Üliõpilase nominaalne õppeaeg ei pikene juhul kui nii sätestab ülikoolidevaheline koostööleping (ühisõppekavad, topeltkraad vmt).
+    § 8.  Õppevormi, ja õppekava vahetus ning õpingute jätkamine
+        (1) Üliõpilasel on õigus vahetada õppevormi õppetöö korralduse alusel.
+        (2) Üliõpilasel on õigus vahetada õppekava õppeprorektori otsuse alusel.
+        (3) Õppekava vahetamise taotlemiseks esitab üliõpilane akadeemilises kalendris määratud täiendava immatrikuleerimise tähtajaks avalduse ning ÕIS-is täidetud VÕTA taotluse selle teaduskonna dekanaati, kuhu kuulub õppekava, millele ta kandideerib.
+        (4) Õppekava vahetamist võib taotleda üliõpilane, kes on kogunud vastavasse õppekavasse sobivatest õppeainetest oma esimese õppetööst osavõetud semestri lõpuks vähemalt 30 EAP-d või teise või enama semestri lõpuks kumulatiivselt vähemalt 22,5 EAP-d iga õpitud semestri kohta. Õppekava vahetuse korral kohaldub üliõpilasele uue õppekava nominaalkestus, millest arvatakse maha kasutatud semestrite arv. Dekaan võib kehtestada õppekava vahetamiseks täiendavad tingimused.
+        (5) Taasimmatrikuleerimine on tasuta õpingute jätkamine samal õppekaval kasutamata nominaalsete semestrite alusel.
+        (6) Taasimmatrikuleerimist sama õppekava tasuta õppe jätkamiseks on võimalik taotleda, kui taotleja(l):
+            1) on õppekavast sooritatud vähemalt 30 EAP mahus õppeaineid;
+            2) jõuab õppekava lõpetamiseni õppides igal kasutamata nominaalsemestril 30 EAP mahus õppekava õppeaineid;
+            3) ei ole tasuta õppimise piirangut tulenevalt ülikooli senati kehtestatud Tallinna Tehnikaülikooli I ja II astme tasemeõppe vastuvõtueeskirjast;
+            4) vastab dekaani kehtestatud täiendavatele tingimustele.
+        (7) Taasimmatrikuleerimist taotletakse akadeemilises kalendris näidatud täiendava immatrikuleerimise tähtajaks teaduskonna dekanaati esitatud avalduse ning ÕIS-is täidetud VÕTA taotluse alusel.
+        (8) Edasijõudmatuse ja õpingutest mitteosavõtu tõttu eksmatrikuleeritud endine üliõpilane võib taotleda immatrikuleerimist tasulisse õppesse mitte varem kui ühe semestri möödumisel ning taasimmatrikuleerimist tasuta õppesse mitte varem kui kahe aasta möödumisel eksmatrikuleerimisest.
+        (9) Ebaväärika käitumise tõttu eksmatrikuleeritud endine üliõpilane võib taotleda immatrikuleerimist tasulisse õppesse mitte varem kui ühe aasta möödumisel ning taasimmatrikuleerimist tasuta õppesse mitte varem kui kahe aasta möödumisel eksmatrikuleerimisest.
+4. peatükk 
+TASUTA ÕPE JA ÕPPEKULUDE HÜVITAMINE
+    § 9.  Tasuta õpe 
+        (1) Õppekulusid ei hüvita üliõpilane, kes:
+            1) on immatrikuleeritud eestikeelsele õppekavale, õpib täiskoormusega ja täidab kumulatiivselt igal semestril nõutava õppe mahu;
+            2) on immatrikuleeritud tasulisele ingliskeelsele õppekavale senati otsuse alusel tasuta õppesse, kes õpib täiskoormusega ja täidab kumulatiivselt igal semestril nõutava õppe mahu;
+            3) on immatrikuleeritud tasulisele õppekavale sihtstipendiumiga õppesse, kes õpib täiskoormusega õppe nominaalajal, tulenevalt ÕKE §-st 13;
+            4) on immatrikuleeritud või viidud õpingute ajal sportlaskohale Tallinna Tehnikaülikooli I ja II astme tasemeõppe vastuvõtueeskirja alusel;
+            5) on õppinud dekaani või õppeprodekaani korralduse alusel välisriigis ja kus sooritatud õpinguid võtab ülikool õppekavasse sobivatest ainetest arvesse vähemalt 15 EAP mahus iga semestri kohta välisriigis õppimise semestri ja sellele järgneva semestri eest;
+            6) õpib ülikoolis tasulisel õppekaval semestritasuga, välisriigis õppimise semestri(te) eest. 
+(2) Tasu ei nõuta üliõpilaselt, kes õpib eestikeelse õppekava alusel täiskoormusega, aga ei ole semestri lõpuks kumulatiivselt täitnud kogu nõutava õppe mahtu, kui üliõpilane jätkab õpinguid sama õppekava järgi ja on alla 7-aastase lapse või puudega lapse vanem või eestkostja või keskmise, raske või sügava puudega või osaliselt või täielikult töövõime kaotanud isik. Üliõpilane kohustub õppekulude hüvitamisest vabastamise taotluse ja eeltoodud asjaolusid tõendava dokumendi esitama dekanaati sügissemestril kuni 30. septembrini ja kevadsemestril kuni 15. veebruarini. Üliõpilane  jätkab tasuta õppimist ka osakoormusega õppesse langemisel kuni osakoormuse nõue on täidetud ja käesolevas lõikes toodud tingimus kehtib. Üliõpilane on kohustatud õppekulud hüvitama alates taotluses olnud tingimuse äralangemise semestrile järgnevast semestrist, võtmata arvesse eelnevat õppemahu täitmist.
+    § 10.  Õppekulude hüvitamine tasuta õppes õppivatel üliõpilasel 
+        (1) Eestikeelsele õppekavale immatrikuleeritud täiskoormusega õppiv üliõpilane, kes katkestab õpingud omal soovil semestri sees hiljem kui 70 päeva semestri algusest, on kohustatud hüvitama sooritamata ainepunktide tasu deklareeritud õppeainete mahus õpingute katkestamise päeva seisuga, vastavalt senati kehtestatud täitmata jäänud ainepunkti tasumäärale, v.a § 9 lõikes 2 nimetatud üliõpilased. 
+        (2) Ingliskeelsele õppekavale tasuta õppesse või sihtstipendiumiga õppesse immatrikuleeritud täiskoormusega õppiv üliõpilane, kes katkestab õpingud omal soovil semestri sees peale semestri õpingukava esitamise tähtaega, on kohustatud hüvitama sooritamata ainepunktide tasu deklareeritud õppeainete mahus õpingute katkestamise päeva seisuga, vastavalt senati kehtestatud täitmata jäänud ainepunkti tasumäärale.
+        (3) Eesti- või ingliskeelsele õppekavale tasuta õppesse või sihtstipendiumiga õppesse immatrikuleeritud täiskoormusega õppiv üliõpilane on kohustatud hüvitama õppekulud, kui tal on õppekavajärgsest õppemahust semestri lõpuks täitmata rohkem kui 6 EAP-d,  iga ainepunkti eest, mis ületab 6 EAP-d. Ainepunkte arvestatakse kumulatiivselt, võttes arvesse, et õppemaht on 30 ainepunkti semestris ja 60 ainepunkti õppeaastas. Tasu nõutakse üliõpilase nominaalse õppeaja jooksul vastavalt senati kehtestatud täitmata jäänud ainepunkti tasumäärale, v.a nominaalse õppeaja viimase semestri täitmata jäänud ainepunktide eest. Nominaalse õppeaja viimase semestri osas kohustub üliõpilane hüvitama õppekulud õppekava täies mahus täitmisest puuduolevate ainepunktide eest, v.a lõputöö/lõpueksami ainepunktid, vastavalt senati kehtestatud täitmata jäänud ainepunkti tasumäärale.
+(4) Nominaalsele õppeajale järgneva esimese semestri eest eesti- või ingliskeelsele õppekavale tasuta õppesse immatrikuleeritud täiskoormusega õppivalt üliõpilaselt õppekulude hüvitamist ei nõuta. Edaspidi nõutakse nimetatud üliõpilaselt lõputöö eest tasu lõputöö deklareerimisel üks kord, 50% ulatuses, vastavalt senati poolt kehtestatud teaduskonna ainepunkti tasumäärale. 
+    § 11.  Õppekulude hüvitamine tasulises õppes õppivatel üliõpilastel
+        (1) Üliõpilane kohustub hüvitama õppekulud vastavalt senati poolt kehtestatud tasumääradele kui ta:
+            1) on immatrikuleeritud täis- või osakoormusega tasulisse õppesse;
+            2) vahetab õpingute jooksul õppekava ja jätkab tasulises õppes;
+            3) on õpingute jooksul kaotanud täiskoormusega õppe õiguse ja õpib osakoormusega õppes. 
+        (2) Õppekulude hüvitamine tasulises õppes õppival üliõpilasel eestikeelsel õppekaval toimub semestriks deklareeritud ainepunktide alusel.
+        (3) Üliõpilane kohustub hüvitama õppekulud ingliskeelsel õppekaval:
+            1) täiskoormusega õppes nominaalaja jooksul semestritasu alusel sõltumata deklareeritud ainepunktide arvust nominaalse õppeaja semestrite arvule vastav arv kordi;
+            2) pärast üliõpilase nominaalse õppeaja lõppu semestri õpingukavasse deklareeritud ainepunktide mahu alusel;
+            3) osakoormusega õppes semestri õpingukavasse deklareeritud ainepunktide mahu alusel;
+            4) ainepunkti tasu alusel õpinguid alustanud üliõpilasel semestri õpingukavasse deklareeritud ainepunktide mahu alusel.
+        (4) Akadeemilise puhkuse ajal õppeaineid deklareerinud semestritasuga üliõpilane tasub oma õpingute eest semestritasu, tasulises õppes õppiv üliõpilane, kes hüvitab õppekulusid ainepunkti tasu alusel,  tasub vastavalt deklareeritud ainepunktidele.
+        (5) Sihtstipendiumiga õppes alustanud üliõpilane tasub peale nominaalse õppeaja lõppu järgnevatel semestritel oma õpingute eest semestri õpingukavasse deklareeritud ainepunktide mahu alusel.
+Kui üliõpilane on immatrikuleeritud tasulisse õppesse, ei viida üliõpilast õpingute jooksul üle tasuta õppesse. 
+    § 12.  Õppekulude hüvitamise lepingu sõlmimine, arvete esitamine ja tasumine 
+        (1) Tasulisse õppesse immatrikuleeritud või õpingute ajal osakoormusega õppesse üle viidud üliõpilasega sõlmitakse õppekulude hüvitamise leping. Nimetatud leping sõlmitakse üliõpilase ja ülikooli vahel ÕIS-is kirjalikku taasesitamist võimaldavas vormis. Lepingu eritingimuste tüüpvormi ja üldtingimused kinnitab rektor. Üliõpilasel on ÕIS-i kasutamine piiratud kuni ülikooliga lepingu sõlmimiseni.
+        (2) Üliõpilane, kes õpib tasulises õppes või hüvitab õppekulusid puuduvate ainepunktide eest, on kohustatud hüvitama õppekulud vastavalt ülikooli senati poolt kehtestatud tasumääradele. Tasumäärad kehtestab senat igaks õppeaastaks eraldi otsusega.
+        (3) Üliõpilasele esitatakse käesolevast eeskirjast või õppekulude hüvitamise lepingust tulenevalt arve õppekulude hüvitamiseks (tasu maksmiseks). Õppekulude hüvitamise arve esitatakse ÕIS-is peale deklareerimistähtaega kolme nädala jooksul.
+        (4) Lõputöö kaitsmisele lubamise eeltingimus on lõputöö eest esitatud arve tasumine hiljemalt viis tööpäeva enne lõputöö kaitsmise toimumist. 
+        (5) Arve puuduvate ainepunktide eest lähtudes eelmiste semestrite kumulatiivsetest sooritustest esitatakse peale semestri lõppu vastavalt § 10 sätestatule. 
+        (6) Arve tasumise tähtajaks on kümme kalendripäeva arve esitamisest. Tasu maksmisega viivitamisel nõutakse üliõpilaselt viivist 0,06% tähtajaks tasumata summalt iga viivitatud kalendripäeva eest.
+        (7) Üliõpilase avalduse alusel ja dekaani nõusolekul pikendatakse õppekulude hüvitamise kohta esitatud arve tasumise tähtaega kuni kolm kalendrikuud, aga mitte kauem kui akadeemilises kalendris näidatud vastava semestri kontaktõppe lõpptähtajani.
+        (8) Õppekulude hüvitamisest tulenev nõue üliõpilase vastu loovutatakse kas täielikult või osaliselt kolmandale isikule või nõutakse see sisse kohtu kaudu.
+    § 13.  Sihtstipendium
+        (1) Ülikoolil on õigus määrata immatrikuleerimisel tasulisele õppekavale täiskoormusega õppivale üliõpilasele mitterahaline sihtstipendium, millega vabastatakse üliõpilane tasu maksmisest.
+        (2) Sihtstipendiumite arvu õppekavati kinnitab ülikooli senat igaks õppeaastaks.
+        (3) Sihtstipendium määratakse vastavalt senati otsusega kehtestatud sihtstipendiumi kohtade arvule ja üliõpilaskandidaatide paremusjärjestusele tulenevalt vastuvõtutingimustest. Sihtstipendium määratakse üliõpilase õppe nominaalajaks.
+        (4) Sihtstipendiumi saab määrata ühele isikule samal õppekaval õppimiseks ainult üks kord. Juhul kui sihtstipendiumi saanud üliõpilane loobub õppekohast enne akadeemilises kalendris määratud õppetööalase liikumise lõpukuupäeva, võib dekaan määrata sihtstipendiumi pingereas järgmisele.
+        (5) Sihtstipendium vabastab tasu maksmisest juhul, kui üliõpilane õpib täiskoormusel ja kui õppekava kohaselt täitmisele kuuluvast eelmiste semestrite õppemahust ei ole semestri lõpuks täitmata rohkem kui 6 EAP-d, analoogselt tasuta õpinguid alustanud õppijaga.
+        (6) Sihtstipendiumi õiguse kaotanud üliõpilane on kohustatud alates sihtstipendiumi õiguse kaotamise semestrist hüvitama õppekulud õpingute eest vastavalt ülikooli senati kehtestatud tasumääradele.
+5. peatükk 
+ÕPPETÖÖ
+    § 14.  Õppeained
+        (1) Üliõpilase õpitavad õppeained jagunevad õpingukavas kohustuslikeks, valik- ja vabaaineteks. Kohustuslik on õppeaine, mis tuleb õppekava täitmiseks tingimata läbida. Valikaine on üliõpilase õppekavaga määratud õppeainete hulgast valitav õppeaine. Vabaaine on üliõpilase vabalt valitav õppeaine, mis võimaldab üliõpilasel avardada üldist silmaringi või täiendada erialaseid teadmisi ja oskusi.
+        (2) Õppeainele võib kehtestada kuni kaks eeldusõppeainet.
+        (3) Õppeaine erivormid on lõputöö, lõpueksam ja praktika.
+        (4) Õppeainele koostatakse õppeainet õpetavas üksuses ainekava vastavalt õppeprorektori kinnitatud ainekava ja õppekava vormistamise juhendile.
+        (5) Igale õppeainele määrab õpetav üksus vastutava õppejõu. Vastutav õppejõud koordineerib õppeainet õpetavate õppejõudude tööd ja vastutab ainekava nõuetekohase koostamise eest.
+        (6) Igaks õpetamissemestriks määrab õpetav üksus tunniplaani esildises õppeainele õpetava(d) õppejõu(d). Õpetav õppejõud võib olla õppeaine põhiõppejõud või kaasõppejõud.
+        (7) Õpetamissemestriks koostab põhiõppejõud õppeainele laiendatud ainekava. Laiendatud ainekava sisaldab õppeaine eesmärke, õpiväljundeid, käsitletavate teemade loetelu ja sisu lühikirjeldust, õppeaine raames tehtavate tööde loetelu, ajakava, õppekirjanduse loetelu ja õppekorraldust ning valitud hindamismeetoditele vastavaid hindamiskriteeriume. Laiendatud ainekava on üliõpilastele kättesaadav ÕIS-is hiljemalt õppeaines toimuva õppetöö alguseks.
+        (8) Õppekavadesse mittekuuluvaid õppeaineid õpetatakse tasu eest kui rektori käskkirjas ei sätestata teisiti.
+    § 15.  Õpingukava
+        (1) Õpingukava on ÕIS-is üliõpilase poolt eelseisvaks semestriks deklareeritud loend õppeainetest, sooritatavast lõpueksamist/kaitstavast lõputööst, mida ta kohustub sooritama või kaitsma. Õpingukavaga registreerub üliõpilane algava semestri õppetööle ja määrab oma õppekava läbimise individuaalse plaani. 
+        (2) Õppeaine deklareerimine on õppeaine valimine õpingukavasse. Üliõpilane deklareerib õppeaine põhiõppejõule. 
+        (3) Praktikat semestri õpingukavas ei deklareerita. 
+        (4) Lõputöö koos teemaga/lõpueksam deklareeritakse õpingukavas semestri algul. Dekaan võib erandina lubada deklareerida lõputööd koos teemaga/lõpueksamit ka muul ajal õppeaasta jooksul. 
+        (5) Üliõpilane, kes on lõputöö juhendamise juhendajaga kokku leppinud, lisab juhendaja nime õpingukavasse. Kui üliõpilasel ei ole lõputööd deklareerides veel juhendajat, esitab ta õpingukava juhendaja andmeteta, täites ainult lõputöö teema välja. Üliõpilane võib vajadusel lõputöö teema ja juhendaja leidmiseks pöörduda programmijuhi poole. 
+        (6) Lõpueksami/lõputöö deklaratsiooni kehtivusaeg on analoogne teiste õppeainete deklaratsioonide kehtivusajaga.
+        (7) Lõputöö kaitsmisele lubamiseks esitab lõputöö deklareerinud üliõpilane kaitsmistaotluse ÕIS-is akadeemilises kalendris ette nähtud tähtajaks. Juhul kui kaitsmistaotlust ei esitata, arvestatakse tulemuseks mitteilmunud. 
+        (8) Juhul kui üliõpilane ei deklareeri eelolevaks semestriks õppeaineid, esitab ta õppeaineid mittesisaldava õpingukava ehk nulldeklaratsiooni. 
+        (9) Üliõpilane peab koostama ja esitama igaks õppetööst osavõtu semestriks õpingukava, v.a välisriigi õppeasutusse või meresõidupraktikale siirdumisel.
+        (10) Õppekava versioonile koostatakse tüüpõpingukava, mis hõlbustab üliõpilase õpingukava koostamist. Tüüpõpingukavas on õppekava õppeained jaotatud semestrite kaupa. Tüüpõpingukava alusel koostatakse tunniplaan õppekava nominaalkestusega läbimiseks. Tüüpõpingukava koostatakse eraldi päevaõppele ja sessioonõppele. Üliõpilase õpingukava võib erineda semestri tüüpõpingukavast.
+        (11) Üliõpilane esitab õpingukava akadeemilises kalendris märgitud tähtajaks.
+        (12) Üliõpilane valib õpingukavasse need õppeained, mida ta eeloleval semestril soovib ja saab õppida. Õppida saab õppeaineid, mille ainekavas märgitud eeldusained on sooritatud ja täidetud on muud eeltingimused. Õppejõud võib lubada üliõpilase õppeainet õppima ka eeldusaineid läbimata.
+        (13) Enne uue semestri õppeainete deklareerimist tuleb üliõpilasel vastata tagasiside küsimustele ÕIS-is, mis tulenevad rektori kehtestatud õppetegevuse tagasiside küsimise ja arvestamise eeskirjast.
+        (14) Õppeainet õpetav üksus koostab vajadusel õppeaine deklareerimise reeglid, mis tehakse üliõpilastele kättesaadavaks ÕIS-is deklareerimisperioodi alguseks.
+        (15) Üliõpilasel on õigus valida oma õpingukavasse kõiki ülikoolis õpetatavaid õppeaineid. Õppekavasse mittekuuluvad õppeained kantakse vabaõppemoodulisse. Programmijuhi otsusel võib õppekavasse mittekuuluvaid õppeaineid kanda õppekava teistesse sobivatesse moodulitesse.
+        (16) Üliõpilane saab valida ÕIS-is kõrvaleriala mooduli. Üliõpilane, kes sooritab õpingute jooksul kõik mõne teise õppekava kõrvaleriala moodulisse kuuluvad õppeained, saab ÕIS-i märke kõrvaleriala täitmise kohta. Kõrvaleriala täitmise korral lisatakse kõrvaleriala info üliõpilasele diplomiga koos väljaantavale akadeemilisele õiendile. 
+        (17) Semestri lõpuks sooritamata jäänud õppeainet saab tasuta õppiv üliõpilane üliõpilasena uuesti deklareerida üks kord. Valikaine ja vabaõppe mooduli õppeaine puhul võib üliõpilane selle deklareerimisest ja sooritamisest loobuda.
+        (18) Õppejõud võib põhjendatud juhtudel (aine ainult tasulises õppekavas,  ainekood ei ole õige,  eeldusained sooritamata,  limiteeritud kuulajakohtade arv,  valesti valitud õppejõud) tühistada üliõpilase õppeaine deklaratsiooni kuni akadeemilises kalendris toodud tähtajani. Erandolukorrad lahendab programmijuht.
+    § 16.  Praktika 
+        (1) Praktikat kui õppeaine erivormi koordineerib praktika kuraatorina praktika aine õppejõud, kui teaduskonnasisesest praktika korrast ei tulene teisiti. Praktika kuraator on nõuandja, kes soovitab vajadusel praktikakohti ning selgitab ja täpsustab nõudeid praktikakohale ja tegevusalale. Praktika kuraator koostab praktika juhendi, mis on ÕIS-is kättesaadav samal viisil nagu laiendatud ainekava. Praktika juhend kooskõlastatakse programmijuhiga. Praktika kuraatorile vastava rolli ÕIS-is määrab dekaani poolt nimetatud dekanaadi töötaja. Dekaan kehtestab teaduskonnasisese praktika korra.
+        (2) Ülikooli, üliõpilase ja praktikat korraldava juriidilise isiku vahel võib sõlmida praktikalepingu. Praktika arvestust võib taotleda õpinguaja kestel ja kogu õppekavas ettenähtud praktika mahu ulatuses korraga. Praktika peab olema arvestatud enne lõpueksami sooritamist või lõputöö kaitsmist. Eksternina lõpetamise korral toimub praktika arvestamine enne lõputöö kaitsmisele või lõpueksamile lubamist.
+        (3) Praktikat ei deklareerita semestri õpingukavas. Peale praktika sooritamist esitab üliõpilane praktika arvestamiseks ÕIS-is avalduse. Muud praktika läbimist tõendavad dokumendid (tõendid, praktikaaruanne vmt) määratakse teaduskonnasisese praktika korraga ning need esitatakse vastavalt teaduskonnas kehtestatud korrale. Praktika aine õppejõud kannab praktika tulemuse ÕIS-i.
+        (4) Meresõiduohutuse seadusega seotud õppekavadel toimub aastane meresõidupraktika.
+    § 17.  Eksternina lõputöö kaitsmine ja lõpueksami sooritamine
+        (1) Eksternina on võimalik kaitsta lõputööd või sooritada lõpueksamit.
+        (2) Lõputöö kaitsmiseks või lõpueksami sooritamiseks eksterniks arvamiseks sõlmitakse isiku esitatud avalduse alusel ÕIS-is eksternileping kirjalikku taasesitamist võimaldavas vormis. Nimetatud lepingu eritingimuste tüüpvormi ja üldtingimused kinnitab rektor. Eksternil on ÕIS-i kasutamine piiratud kuni ülikooliga lepingu sõlmimiseni.
+        (3) Vastava kõrgharidusastme lõputöö kaitsmisele/lõpueksamile lubamise eeldused eksternina on täidetud, kui isikul on:
+            1) nõutav eelnev haridustase;
+            2) sooritatud kõik õppekavajärgsed õppeained kuni lõputöö kaitsmiseni või lõpueksami sooritamiseni;
+            3) lõputöö kaitsmise puhul koostatud ülikooli nõuetele vastav lõputöö.
+        (4) Lõputöö kaitsmisele/lõpueksamile lubamise eelduste täitmist kontrollitakse õppekava haldava teaduskonna dekanaadis hiljemalt kaks nädalat enne lõputöö kaitsmisele lubamist/lõpueksami toimumist. 
+        (5) Eksternilepingu sõlmimisest võib ülikool keelduda, kui isikul on ülikooli ees rahalisi võlgnevusi ja/või ta on viimase kolme aasta jooksul alates eksternina lõpetamise taotluse esitamisest rikkunud akadeemilisi tavasid üliõpilasena või eksternina.
+        (6) Eksternilepingu sõlmimiseks peab taotleja esitama õppekava haldava teaduskonna dekanaati:
+            1) lõputöö kaitsmise või lõpueksami sooritamise taotluse;
+            2) eelnevat haridust tõendava lõpudokumendi;
+            3) VÕTA taotluse ÕIS-is ja nõutud dokumendid, v.a soorituste osas, mis on tehtud Tallinna Tehnikaülikoolis sama õppekava üliõpilasena;
+            4) isikut tõendava dokumendi.
+        (7) Eksternina lõpetajale kohaldatakse käesoleva eeskirja sätteid vastavalt eksterni taotletavale kõrgharidusastmele.
+6. peatükk 
+ÕPISOORITUSED
+    § 18.  Hindamismeetodid ja hindamiskriteeriumid 
+        (1) Hindamismeetod on teadmiste ja oskuste omandatuse tõendamise viis (nt suuline või kirjalik eksam või arvestus, essee, aruanne, rühmatöö, raport, küsimustik).
+        (2) Hindamiskriteerium kirjeldab hinnatavate teadmiste ja oskuste oodatavat taset ning ulatust vastava hindamismeetodi kontekstis.
+        (3) Õppeaine õpiväljundid, hindamismeetodid ja hindamiskriteeriumid peavad olema omavahel seotud.
+        (4) Õppeaine õpiväljundite saavutamise hindamismeetodid, -kriteeriumid ja -korralduse, sh lõpphinde kujunemise põhimõtted mitme meetodiga hindamise puhul, määrab õppejõud laiendatud ainekavas. Laiendatud ainekavas määratud hindamismeetodid ja hindamiskriteeriumid on üliõpilasele kättesaadavad hiljemalt õppeaines toimuva õppetöö alguseks ning neid ei muudeta õpetamissemestril.
+        (5) Õppeaine lõpphinne võib kujuneda eraldi osade koondist (nt kodutöö, kontrolltöö, eksam, arvestus) või üksnes eksami või arvestuse tulemusest õppeperioodi lõpus. Juhul kui lõpphinne moodustub osaliselt või täielikult jooksva õppetöö tulemustest, kirjeldatakse jooksva õppetöö tulemuste hindamiskriteeriumid ja osakaalud lõpphindest, sh võimalikud hindamisele pääsemise eeldused, vastava õppeaine laiendatud ainekavas koos soorituste toimumise tähtaegadega.
+        (6) Kui üliõpilane ei ole täitnud õppejõu poolt hindamiskriteeriumites nimetatud hindamisele pääsemise eeldust, ei ole üliõpilasel võimalik saavutada aines positiivset lõpptulemust.
+        (7) Ülikoolil on õigus kontrollida üliõpilase esitatud töid plagiaadituvastussüsteemide abil.
+    § 19.  Õpiväljundite saavutamise hindamise viisid ja skaala
+        (1) Hindamine võib olla eristav või mitteeristav.
+        (2) Eristava hindamise puhul kujuneb õppurile lõpphinne, mis tuleneb õpiväljundite saavutatuse tasemest järgmise skaala alusel:
+„5“ („A”) – „suurepärane” – silmapaistev ja eriti laiapõhjaline õpiväljundite saavutamise tase, mida iseloomustab väga head taset ületav teadmiste ja oskuste vaba ning loov kasutamine;
+„4” („B”) – „väga hea” – väga heal tasemel õpiväljundite saavutamine, mida iseloomustab teadmiste ja oskuste eesmärgipärane ja loov kasutamine. Spetsiifilisemate ja detailsemate teadmiste ning oskuste osas võivad ilmneda mittesisulised ja mittepõhimõttelised eksimused;
+„3” („C”) – „hea” – heal tasemel õpiväljundite saavutamine, mida iseloomustab teadmiste ja oskuste eesmärgipärane kasutamine. Spetsiifilisemate ja detailsemate teadmiste ning oskuste osas avaldub ebakindlus ja ebatäpsus;
+„2” („D”) – „rahuldav” – piisaval tasemel õpiväljundite saavutamine, mida iseloomustab teadmiste ja oskuste kasutamine tüüpolukordades, erandlikes olukordades avalduvad puudujäägid ja ebakindlus;
+„1” („E”) – „kasin” – minimaalselt lubataval tasemel olulisemate õpiväljundite saavutamine, mida iseloomustab teadmiste ja oskuste kasutamine tüüpolukordades piiratud viisidel, erandlikes olukordades avalduvad märgatavad puudujäägid ning ebakindlus;
+„0” („F”) – „puudulik” – õppur on omandanud teadmised ja oskused miinimumtasemest madalamal tasemel.
+        (3) Mitteeristava hindamise puhul määratakse lõpphinne lävendikriteeriumiga, millele vastaval või mida ületaval õpiväljundite saavutamisel hinnatakse tulemus piisavaks sõnaga „arvestatud” (A) ning millest madalamal tasemel tulemus hinnatakse ebapiisavaks sõnaga „mittearvestatud” (M).
+        (4) Positiivne tulemus on eristava hindamise korral hinne „1“–„5“, mitteeristava hindamise korral „A“.
+    § 20.  Lõpphinne ja kaalutud keskhinne
+        (1) Õppeaine loetakse läbituks või lõputöö üliõpilase poolt kaitstuks või lõpueksam sooritatuks pärast positiivse tulemuse saamist hindamisel.
+        (2) Lõpphinded kantakse hindamislehele ÕIS-is ja need kinnitab õppeainet õpetav või juhendav põhiõppejõud, kelle nimele on õppur õppeaine deklareerinud. Hindamisleht on lõpphinde fikseerimise alusdokument.
+        (3) Üliõpilase üldise edukuse iseloomustamiseks kasutatakse kaalutud keskhinnet (edaspidi KKH), mis arvutatakse kõigi positiivsele lõpphindele sooritatud eristava hindamisega õppeainete ja lõputöö või lõpueksami lõpphinnete ning ainepunktide korrutiste summa jagamisel vastavate ainepunktide kogusummaga.
+    § 21.  Hindamiskorraldus
+        (1) Hindamiskorralduses lähtutakse akadeemilistest tavadest, et hindamine on õiglane, erapooletu ja üliõpilase õppimist toetav.
+        (2) Üliõpilase teadmiste kontrolli korralduse määrab õppejõud. Üliõpilane võib mistahes abivahendeid või materjale teadmiste kontrollil kasutada ainult õppejõu loal ja tingimustel. Õppejõul on õigus üliõpilane teadmiste kontrollilt eemaldada või talle esitatud tööd mitte hinnata, kui üliõpilane kasutab kõrvalist abi või rikub muul moel akadeemilisi tavasid. Õppejõud märgib sel juhul konkreetse teadmiste kontrolli või lõpphinde tulemuseks „0“ (puudulik) või „M“ (mittearvestatud).
+        (3) Kui õppejõud märgib teadmiste kontrolli või lõpphinde tulemuseks „0“ (puudulik) või „M“ (mittearvestatud) seoses akadeemilise tava rikkumisega üliõpilase poolt, sisestab õppejõud ÕIS-i vastava selgituse. Selgitus on nähtav üliõpilasele, õppejõule, programmijuhile ja dekaani määratud isiku(te)le.
+        (4) Teadmiste kontrollil osaledes peab üliõpilane õppejõu või teda asendava isiku nõudel esitama isikut tõendava dokumendi.
+        (5) Juhul kui õppeaines toimub eksam, peab eksami sooritamise aegu olema vähemalt kolm, kusjuures eksamiaegade vahe peab olema vähemalt kolm päeva. Kolm väljapakutud eksamiaega sisaldavad ka kordussoorituse aega. Eelnevate eksamite tulemused peavad olema üliõpilastele kättesaadavad ja registreerumine eksamile võimaldatud vähemalt 48 tundi enne viimase eksami toimumist.
+        (6) Õppejõud tagab kirjaliku eksami või arvestusega lõppeva õppeaine lõpphinde kättesaadavuse üliõpilasele ÕIS-is ühe nädala jooksul pärast eksami või arvestuse toimumist. Suulise eksami või arvestusega lõppeva õppeaine lõpphinde teeb õppejõud üliõpilasele teatavaks selle toimumise päeval ja tagab lõpphinde kättesaadavuse ÕIS-is kolme tööpäeva jooksul.
+        (7) Jooksval hindamisel peab iga lõpphinde kujunemise komponendi tulemus olema üliõpilasele kättesaadav kahe nädala jooksul pärast soorituse tähtaega.
+        (8) Kõik lõpphinded peavad olema sisestatud ÕIS-i kolme tööpäeva jooksul alates vastava semestri eksamite sooritamise lõpptähtajast.
+        (9) Eksamite ja arvestuste toimumise ajad peavad olema üliõpilasele ÕIS-is või õppeaine e-toe keskkonnas kättesaadavad hiljemalt neli nädalat enne toimumist. Eksamile ja arvestusele registreerumine ning registreerumise võimalik tühistamine toimub üliõpilase poolt ÕIS-is või õppeaine e-toe keskkonnas, õppejõu poolt määratud tähtajaks.
+        (10) Eksam või arvestus toimub õppeaine õppekeeles.
+        (11) Õppeaine raames toimuvate eksamieelsete konsultatsioonide ajad avalikustatakse koos eksamiaegadega.
+        (12) Eksamile või arvestusele mitteilmunud üliõpilase tulemuseks märgitakse „mitteilmunud” (MI) või „mittearvestatud“ (M). 
+        (13) Üliõpilase poolt semestriks deklareeritud ja sügissemestril kuni kaks nädalat peale eksamite sooritamise lõpptähtaega ning kevadsemestril õppeaasta lõpuks sooritamata õppeainetele, millel puudub tulemus, märgitakse ÕIS-is automaatselt tulemuseks MI / M.
+        (14) Üliõpilasel on kehtiva deklaratsiooni alusel õigus parandada eksami tulemust ühel korral ja ainult väljapakutud eksamiaegade piires. Eksami sooritamise üheks korraks loetakse nii positiivne kui ka negatiivne eksami tulemus ning eksamile mitteilmumine (MI). Lõpphinde arvutamisel võetakse arvesse eksamiaegade piires sooritatud viimase eksami negatiivne või positiivne tulemus.
+        (15) Dekaanil on põhjendatud juhtudel ja õppejõu nõusolekul õigus üliõpilase avalduse alusel pikendada eksami ja arvestuse sooritamise tähtaega sügissemestril kuni kaks nädalat ja kevadsemestril õppeaasta lõpuni. Pikendusperioodil saab üliõpilane sooritada õppeaine eksamit/arvestust üks kord, õppejõu poolt välja pakutud kuupäeval. Nimetatud perioodil saadud tulemused arvestatakse semestri soorituste hulka.
+        (16) Üliõpilasel on õigus põhjendatud juhul esitada dekaanile taotlus õppeaine õpiväljundite saavutamise hindamiseks komisjoni poolt.
+        (17) Üliõpilasel on õigus iga oma soorituse kohta küsida otsuse tegijalt tagasisidet kolme tööpäeva jooksul soorituse teatavakstegemisest alates ja saada sellele kolme tööpäeva jooksul tagasisidet alates vastava soorituse kohta tagasiside küsimisest. 
+    § 22.  Varasemate õpingute ja töökogemuse (VÕTA) arvestamine
+        (1) Üliõpilane võib taotleda VÕTA-t õppekava täitmisel vastavalt ülikooli senati kehtestatud VÕTA tingimustele ja korrale.
+        (2) Õppekava täitmisel, v.a lõputöö või lõpueksam, võib kogu ulatuses arvestada erialast töökogemust ja väljaspool ülikooli sooritatud õpingute tulemusi, välja arvatud lõikes 3 nimetatud ainepunktide osas.
+        (3) Esimesel õppetööst osavõtu semestril tuleb oma õppekava õppeaineid sooritada vähemalt 15 EAP mahus, v.a juhul, kui üliõpilasel on jäänud õppekavast kaitsta ainult lõputöö/sooritada lõpueksam.
+        (4) VÕTA taotlemisel toimub arvete esitamine ja tasumine vastavalt  õppeprorektori poolt kehtestatud VÕTA tasumäärade ja tasumise korrale.
+7. peatükk 
+LÕPUTÖÖ JUHENDAMINE JA KAITSMINE, LÕPUEKSAMI SOORITAMINE 
+    § 23.  Kaitsmiskomisjonide ja lõpueksami komisjonide moodustamine
+        (1) Kaitsmiskomisjonid ja lõpueksami komisjonid moodustab dekaan järgmiselt:
+            1) rakenduskõrghariduse lõputööde kaitsmiskomisjoni ja lõpueksami komisjoni kuulub vähemalt kolm kõrgharidusega liiget;
+            2) bakalaureusetöö või magistritöö kaitsmiskomisjoni ja lõpueksami komisjoni kuulub vähemalt kolm magistrikraadiga või sellele vastava kvalifikatsiooniga liiget.
+        (2) Moodustatud kaitsmiskomisjonide info on kantud ÕIS-i iga õppeaasta alguses, hiljemalt 15. oktoobriks.
+        (3) Kui lõputöö kaitsmisega omistatakse ka kutse, tuleb kaitsmiskomisjoni koosseis kooskõlastada kutsekomisjoniga.
+    § 24.  Lõputööde kaitsmine ja lõpueksamite korraldamine
+        (1) Korralised lõputööde kaitsmised ja lõpueksamid viiakse läbi akadeemilises kalendris märgitud tähtajaks kaks korda aastas.
+        (2) Kaitsmise aja ja koha ning kaitsmisele lubatud üliõpilaste nimed avalikustab kaitsmiskomisjoni esimees hiljemalt kolm tööpäeva enne kaitsmise toimumist. Kinnise (registreeritud osavõtjatega) kaitsmise otsustab dekaan. Kinnise kaitsmise tingimustega ja lõputöö avalikustamisega seotud piirangutega tuleb arvestada lõputöö avalikustamisel ja kaitsmiskomisjoni liikmetega lepingute sõlmimisel.
+        (3) Lõputööd kuuluvad retsenseerimisele dekaani kehtestatud korras.
+        (4) Dekaan võib põhjendatud taotluse alusel lubada kaitsmisel osalemist ka reaalajas toimuva kahesuunalist pildi ja heli ülekannet võimaldava tehnilise vahendi abil.
+        (5) Lõputöö kaitsmise tulemuse kohta koostatakse kaitsmisprotokoll, mille allkirjastab kaitsmiskomisjoni esimees. 
+    § 25.  Lõputöö juhendamine ja koostamine
+        (1) Bakalaureuse-, magistri- ja integreeritud õppe lõputöö juhendajal peab olema vähemalt magistrikraad või sellele vastav kvalifikatsioon. Bakalaureuseõppe lõputöö juhendajaks võib olla ka isik, kellel on kõrgharidus ja vähemalt 5-aastane töökogemus juhendatavas valdkonnas. Rakenduskõrghariduse lõputöö juhendajal peab olema vähemalt kõrgharidus.
+        (2) Lõputööl võib olla kuni kaks juhendajat – põhijuhendaja ja kaasjuhendaja. Põhijuhendaja peab olema ülikooliga lepingulises suhtes, kui ühisõppekavaga seotud lepingud ei sätesta teisiti.
+        (3) Kui juhendaja on väljastpoolt lõpetaja teaduskonda või väljastpoolt ülikooli, tuleb lõputöö juhendaja ja teema kooskõlastada programmijuhiga enne lõputöö kirjutamisega alustamist.
+        (4) Lõputööde vormistamise korra ja töödele esitatavad nõuded kehtestab dekaan.
+        (5) Lõputöö koostatakse õppekavas ette nähtud õppekeeles, eestikeelne lõputöö peab sisaldama ingliskeelset kokkuvõtet. Eestikeelsel õppekaval võib üliõpilase ja juhendaja kokkuleppel lõputöö koostada ka inglise keeles, mis peab sisaldama eestikeelset kokkuvõtet.
+        (6) Üliõpilane, kes soovib kaitsta lõputööd, esitab tähtajaks nõuetekohaselt vormistatud lõputöö, sh lihtlitsentsi. Juhul kui lõputööle on kehtestatud juurdepääsupiirang, esitab üliõpilane lisaks eeltoodule ka lõputöö lühikokkuvõtte. Lõputööde avalikustamise ja säilitamise korra kehtestab rektor.
+    § 26.  Lõputöö kaitsmisele ja lõpueksamile lubamise eeldused
+        (1) Lõputöö kaitsmisele ja lõpueksamile lubamise eeldus on, et õppekavajärgsete õppeainete tulemused on ÕIS-is hiljemalt kolm tööpäeva enne lõputöö kaitsmise või lõpueksami sooritamise tähtaega. Õppekava loetakse täidetuks, kui õppekavas ettenähtud ainepunktid ja moodulid on täidetud. Erand on vabaõppe moodul, mis võib olla alatäidetud teiste moodulite ületäidetuse arvelt, tingimusel, et õppekava kogumaht on täidetud. Mitme peaerialaga õppekava korral peab õppekava olema täidetud vähemalt ühe peaeriala osas.
+        (2) Lõputöö kaitsmisele registreeritakse ja kaitsmisprotokolli lisatakse ainult eeldused täitnud ja kaitsmisele lubatud üliõpilased.
+        (3) Üliõpilane võib lõputöö kaitsmise või lõpueksami eelduse täitmise kontrollimisel taotleda:
+            1) programmijuhi nõusolekul õppekava täitmiseks sobivate õppeainete kandmist ühest moodulist teise;
+            2) mõne sooritatud vabaõppemooduli õppeaine või teiste moodulite valikainete kandmist õppekavavälisteks õppeaineteks. Sel juhul ei arvestata neid eksamihindeid kaalutud keskhinde arvutamisel ja neid õppeaineid ei kanta akadeemilisele õiendile.
+        (4) Üliõpilase ja eksterni lõputöö kaitsmisele või lõpueksamile lubamise lisaeeldused on:
+            1) võlgnevuse puudumine õppekulude hüvitamisel;
+            2) eelkaitsmise puhul eelkaitsmise positiivne tulemus.
+    § 27.  Lõputööde plagiaadikontroll
+        (1) Kaitsmiskomisjoni esimehe määratud isik või kaitsmiskomisjoni sekretär kontrollib lõputöid enne kaitsmist plagiaadituvastussüsteemi kaudu, lisades lõputöö vastavasse andmebaasi.
+        (2) Kaitsmiskomisjoni esimees või tema määratud isikud otsustab/otsustavad plagiaadituvastussüsteemide kaudu saadud tulemuste alusel, kas lõputöös on esinenud plagieerimist (akadeemilise tava rikkumist).
+        (3) Kui lõputöös on esinenud plagieerimist, on kaitsmiskomisjoni esimehel õigus üliõpilast kaitsmisele mitte lubada. Kui teaduskonnas on kehtestatud akadeemiliste tavade rikkumise ja vääritu käitumise menetlemise kord, on kaitsmiskomisjoni esimehel kohustus sellekohaselt akadeemiliste tavade rikkumisest teada anda. Kui teaduskonnas eelnevalt nimetatud korda ei ole, siis informeerib kaitsmiskomisjoni esimees dekaani akadeemilise tava rikkumisest.
+    § 28.  Lõputööde kaitsmine
+        (1) Üliõpilane, kes soovib kaitsta oma lõputööd, esitab akadeemilises kalendris märgitud tähtajaks kaitsmistaotluse, millel on lõputöö originaalkeel, pealkiri eesti ja inglise keeles ning juhendaja(te) nimi, teise astme üliõpilased ka CERCS klassifikaator(id).
+        (2) Esitatud kaitsmistaotluse kinnitab põhijuhendaja akadeemilises kalendris märgitud tähtajaks, millega kinnitab lõputöö pealkirja ja kaitsmiskõlbulikkuse.
+        (3) Kaitsmiskomisjoni esimees võib lõputööd kaitsmisele mitte lubada, kui töö ei vasta lõputööle esitatud nõuetele.
+        (4) Dekanaat kinnitab kaitsmistaotlusel lõputöö kaitsmisele lubamise eelduste täitmise vastavalt § 12 lõikele 4 ja §-le 26.
+        (5) Lõputööde kaitsmise korra kehtestab dekaan.
+        (6) Kaitsmisprotseduuri põhietapid on:
+            1) kaitsmisele esitatud dokumentide tutvustamine;
+            2) lõputöö autori ettekanne;
+            3) retsensiooni ärakuulamine ja retsensendi küsimustele vastamine juhul, kui lõputöö kuulub retsenseerimisele;
+            4) kaitsmiskomisjoni liikmete küsimustele vastamine;
+            5) ülddiskussioon (küsimusi võivad esitada ja oma arvamust avaldada kõik kohalviibijad);
+            6) juhendaja arvamuse ärakuulamine;
+            7) otsuse vastuvõtmine ja kaitsmise tulemuse kohta kaitsmisprotokolli vormistamine. 
+        (7) Kaitsmiskomisjon on otsustusvõimeline kui kaitsmisest võtab osa vähemalt kolm eeskirja § 23 lõike 1 punktis 1 või 2 nimetatud liiget.
+        (8) Lõputöid ja nende kaitsmist hindab kaitsmiskomisjon lõputööle kehtestatud hindamiskriteeriumite alusel. Kõik positiivsed hinded tähendavad lõputöö edukat kaitsmist.
+        (9) Lõputöö kaitsmise tulemus kantakse ÕIS-i hiljemalt järgmisel tööpäeval pärast kaitsmise toimumist.
+        (10) Lõputöö kaitsmise korral hindele „0” on lõputööd võimalik uuesti kaitsta kaitsmiskomisjoni määratud tingimustel (nõuda olemasoleva lõputöö täiendamist, uue lõputöö esitamist vmt).
+    § 29.  Lõpueksam
+        (1) Lõpueksamikomisjon määrab lõpueksami sooritamiseks õppesemestris vähemalt ühe aja ja teeb selle teatavaks koos lõpueksami toimumise kohaga hiljemalt kümme kalendripäeva enne lõpueksamit.
+        (2) Lõpueksami deklareerinud ja lõpueksamile lubamise eeldused täitnud üliõpilaste kohta koostatakse dekanaadis õppetöö korraldus.
+        (3) Lõpueksami toimumise korra määrab lõpueksamikomisjoni esimees. Lõpueksamikomisjon on otsustusvõimeline kui hindamisel osaleb vähemalt kolm eeskirja § 23 lõike 1 punktis 1 või 2 nimetatud liiget.
+        (4) Lõpueksamil hinde „0” saanud või eksamile mitteilmunud üliõpilane peab lõpueksami uuesti deklareerima. Põhjendatud juhul on lõpueksamikomisjoni esimehel õigus üliõpilase avalduse alusel lubada lõpueksamil hinde „0“ saanud või lõpueksamile mitteilmunud üliõpilane lõpueksamile enne deklaratsiooni kehtivusaja lõppu. 
+        (5) Lõpueksami tulemus kantakse ÕIS-i hiljemalt viis tööpäeva pärast lõpueksami toimumist.
+8. peatükk 
+AKADEEMILINE PUHKUS JA EKSMATRIKULEERIMINE
+    § 30.  Akadeemiline puhkus
+        (1) Akadeemiline puhkus on üliõpilase vabastamine tema soovil õppetööst üheks või mitmeks täissemestriks, välja arvatud aja- või asendusteenistuse korral. Akadeemilisel puhkusel viibitud semestrit ei loeta õpitud semestriks.
+        (2) Üliõpilane võib omal soovil akadeemilisel puhkusel viibida kuni kaks semestrit üliõpilase nominaalse õppeaja jooksul. Sellele lisaks võib akadeemilisel puhkusel viibida:
+            1) tervislikel põhjustel kuni neli semestrit;
+            2) aja- või asendusteenistuse korral kaks semestrit kuni järgmise semestri alguseni;
+            3) lapse hooldamiseks kuni lapse kolmeaastaseks saamiseni.
+        (3) Akadeemilist puhkust ja selle katkestamist enne akadeemilise puhkuse lõpukuupäeva taotletakse avalduse esitamisega ÕIS-is ja see vormistatakse õppetöö korraldusega. Akadeemilise puhkuse katkestamisel semestri sees loetakse vastav semester õpitud semestriks.
+        (4) Akadeemilisele puhkusele omal soovil võivad üliõpilased minna alates teisest õppetööst osavõtu semestrist. Avaldusi saab esitada kuni akadeemilises kalendris määratud tähtajani.
+        (5) Aja- või asendusteenistuskohustuse täitmiseks ja lapse hooldamiseks lubatakse üliõpilane akadeemilisele puhkusele mistahes ajal õppeaasta jooksul. Aja- või asendusteenistuskohustuse täitmiseks akadeemilisele puhkusele jäämisel peab üliõpilane esitama teatise aja- või asendusteenistusse kutsumisest, lapse hooldamiseks akadeemilisele puhkusele jäämisel lapse sünnitõendi või välisriigi vastava organi poolt välja antud dokumendi, mis on vastavalt Eesti Vabariigis kehtivale korrale legaliseeritud või apostillitud.
+        (6) Tervislikel põhjustel lubatakse üliõpilane akadeemilisele puhkusele igal ajal semestri jooksul, kuid hiljemalt kaks tööpäeva enne semestri lõppu. Enne poolsemestri lõppu esitatud avalduse korral lubatakse üliõpilane akadeemilisele puhkusele üheks või mitmeks semestriks, pärast poolsemestri lõppu esitatud avalduse korral lubatakse akadeemilisele puhkusele mitte vähem kui kaheks järjestikuseks semestriks.  Tervislikel põhjustel akadeemilise puhkuse taotlemisel peab üliõpilane esitama arstitõendi, millel on arsti soovitus akadeemilisele puhkusele jäämiseks.
+        (7) Tervislikel põhjustel akadeemilisel puhkusel viibimist ei saa katkestada õpingute jätkamiseks, v.a õpingute lõpetamiseks või juhul kui üliõpilane on esitanud akadeemilise puhkuse avalduse kaheks semestriks korraga enne akadeemilises kalendris näidatud avalduse esitamise semestri poolsemestri lõpu kuupäeva.  Viimati nimetatud juhul  saab üliõpilane akadeemilise puhkuse katkestada enne kaheks semestriks võetud puhkuse teise semestri algust.
+        (8) Käesoleva paragrahvi lõikes 5 ja 6 nimetatud lisadokumendid tuleb lisada ÕIS-i avaldusele.
+        (9) Akadeemilise puhkuse avaldust esitades on üliõpilasel õigus deklaratsioon ÕIS-is tühistada. Enne avalduse esitamist ÕIS-i kantud lõpphinded jäävad kehtima.
+        (10) Omal soovil ja tervislikel põhjustel akadeemilisel puhkusel viibimise ajal võivad üliõpilased ühes semestris esitada õpingukavas õppeaineid, v.a lõputöö/lõpueksam, ja osaleda õppetöös kuni 18 EAP ulatuses. Keskmise, raske või sügava puudega isikul, alla 3-aastase lapse või puudega lapse vanemal või eestkostjal ja üliõpilasel, kes on akadeemilisel puhkusel seoses aja- või asendusteenistuse läbimisega, on õigus täita õppekava piiranguteta, v.a lõputöö/lõpueksam. 
+    § 31.  Eksmatrikuleerimine
+        (1) Üliõpilane eksmatrikuleeritakse järgmistel juhtudel:
+            1) ülikooli lõpetamisel seoses õppekava täitmisega täies mahus;
+            2) üliõpilase omal soovil;
+            3) ülikooli algatusel (edasijõudmatuse, õpingutest mitteosavõtu, õppetööle mitteasumise, ebaväärika käitumise,  eeskirja §-is 33 nimetatud akadeemilise tava rikkumise, nakkushaigust põhjustava viiruse leviku tõkestamise piirangute rikkumise, õppekulude eest tasumata jätmise, õppekava sulgemise ja üliõpilase surma korral).
+        (2) Üliõpilane eksmatrikuleeritakse seoses õppekava täitmise ja diplomi andmisega, kui ta on täitnud õppekava täies mahus.
+        (3) Üliõpilane eksmatrikuleeritakse omal soovil, kui ta on esitanud selleks vastavasisulise avalduse ÕIS-is.
+        (4) Üliõpilane eksmatrikuleeritakse edasijõudmatuse tõttu, kui ta:
+            1) on esimesel õppetööst osavõtu semestril kogunud vähem kui 15 EAP-d oma õppekava õppeainetest, v.a juhul kui dekaan on lubanud sooritada vähem õppeaineid;
+            2) ei ole õppeaasta lõpuks täitnud vähemalt osakoormusega õppimise nõuet;
+            3) on lõputöö kaitsmisel/lõpueksami sooritamisel saanud kahel korral negatiivse hinde.
+        (5) Üliõpilane, v.a akadeemilisel puhkusel, meresõidupraktikal viibiv või külalisüliõpilasena õppiv üliõpilane, eksmatrikuleeritakse õpingutest mitteosavõtu tõttu, kui ta ei ole:
+            1) esitanud akadeemilises kalendris määratud tähtajaks õpingukava;
+            2) esimesel õppetööst osavõtu semestril deklareerinud akadeemilises kalendris määratud tähtajaks oma õppekava õppeaineid vähemalt 15 EAP ulatuses, v.a juhul kui dekaan on lubanud deklareerida vähem õppeaineid;
+            3) ilmunud füüsiliselt nõustamisele eeskirja § 34 lõike 5 alusel;
+        (6) Üliõpilane, v.a akadeemilisel puhkusel viibiv üliõpilane, eksmatrikuleeritakse õppetööle mitteasumise tõttu, kui ta ei ole esimesel õppetööst osavõtusemestril esitanud õpingukava.
+        (7) Üliõpilane eksmatrikuleeritakse õppekulude hüvitamata jätmise korral.
+        (8) Üliõpilane eksmatrikuleeritakse õppekava sulgemise korral, kui ta ei ole esitanud ettenähtud tähtajaks avaldust teisele õppekavale üleminekuks.
+        (9) Üliõpilase ebaväärika käitumise, akadeemilise tava rikkumise või nakkushaiguse leviku tõkestamiseks kehtestatud piirangute rikkumise tõttu üliõpilase eksmatrikuleerimise otsustab õppeprorektor dekaani esildise alusel, kuulanud ära üliõpilasesinduse arvamuse, järgmistel juhtudel:
+            1) tahtlikult toime pandud kuriteo eest süüdimõistva kohtuotsuse jõustumisel;
+            2) dokumentide võltsimisel või valeandmete esitamisel;
+            3) rängal eksimisel üldtunnustatud käitumisnormide vastu;
+            4) akadeemiliste tavade rikkumisel;
+            5) nakkushaiguse leviku tõkestamiseks kehtestatud riiklike piirangute või  meetmete (eneseisolatsioon/karantiin, testimine) rikkumisel või ülikooli poolt haiguse tõkestamiseks koostatud või kehtestatud reeglite täitmata jätmisel või mittekohasel täitmisel.
+        (10) Üliõpilane eksmatrikuleeritakse surma korral.
+        (11) Üliõpilast teavitatakse käesoleva paragrahvi lõike 4−9 alusel eksmatrikuleerimisest ÕIS-is.
+    § 32.  Akadeemilised kraadid ja lõpudokumentide väljastamine
+        (1) I ja II kõrgharidusastme akadeemilised kraadid on bakalaureusekraad ja magistrikraad.
+        (2) Ülikooli lõpetanule antakse akadeemiline kraad vastavalt Kõrgharidusstandardile ning haridus- ja teadusministri käskkirjale kõrgharidustaseme õppeõiguste kohta.
+        (3) Üliõpilasele, kes arvatakse üliõpilaste nimekirjast välja seoses õppekava läbimisega täies mahus, või eksternile, kes on õppekava täitnud, väljastatakse diplom ja akadeemiline õiend eesti ning inglise keeles (diploma supplement) vastavalt kõrgharidusseadusele ja sellest tulenevale haridus- ja teadusministri määrusele.
+        (4)  Diplomid ja nende lisaks olevad akadeemilised õiendid antakse välja prorektori korralduse alusel. Dekanaat vormistab korralduse õppe lõpetamise ning bakalaureuse- ja magistriõppe lõpetamisel kraadi omistamise kohta. Magistrikraadi nimetusele võib diplomi plangil sulgudesse lisada õppekava nimetuse või peaeriala nimetavas käändes.
+        (5) Diplom kiitusega (cum laude) antakse rakenduskõrgharidusõppe, bakalaureuseõppe, magistriõppe või integreeritud õppe üliõpilasele:
+            1) kes on täitnud õppekava täies mahus;
+            2) kes kaitses lõputöö või sooritas lõpueksami hindele „5”;
+            3) kelle kaalutud keskhinne on 4,600 või kõrgem, kusjuures arvestatakse kõiki akadeemilisele õiendile kantavaid hindeid.
+        (6) Diplomi väljaandmise kuupäev on prorektori korraldusel märgitud kuupäev üliõpilase eksmatrikuleerimisel õppekava täies mahus täitmisega.
+        (7) Lõpudokumentide pidulik üleandmine toimub lõpuaktusel. Lõpuaktused toimuvad akadeemilises kalendris ette nähtud ajal.
+        (8) Rahvusvaheliste topeltkraadide (double degree) andmisel lepitakse lõputööde kaitsmise kord ja tingimused kokku lepingus, arvestades käesolevas eeskirjas sätestatut.
+9. peatükk 
+AKADEEMILISTE TAVADE RIKKUMINE
+    § 33.  Akadeemiliste tavade rikkumine 
+        (1) Akadeemiliste tavade rikkumiseks loetakse:
+            1) teadmiste kontrollil abimaterjalide kasutamist, kui õppejõud pole selgesõnaliselt lubanud materjale kasutada; 
+            2) teadmiste kontrollil igasuguse muu kõrvalise abi kasutamist (etteütlemine, maha kirjutamine, kodutööde maha kirjutamine, õpiabi foorumite kasutamine, tööde ostmine jms) või eksamikorralduse nõuete rikkumist õppuri poolt; 
+            3) plagieerimist ehk kellegi teise kirjaliku töö esitamist oma nime all või kellegi teise töö ulatuslikku ümbersõnastamist, refereeringut või tsiteerimist ilma nõuetekohase akadeemilise viitamiseta; 
+            4) iseenda töö uuesti esitamist, kui seda on varasemalt lõpphinde kujunemisel arvesse võetud; 
+            5) teise õppuri eest hindamisel osalemist või teisel isikul enda nimel hindamisel osalemise võimaldamist; 
+            6) pahatahtlikku hinnatavate tööde avalikuks tegemist; 
+            7) tegelikkusele mittevastavate andmete (valeandmete) teadlikku esitamist oma töödes, taotlustes (sh VÕTA) jms; 
+            8) ülikooli maine kahjustamist, milleks on ülikooli kohta põhjendamatute negatiivsete väärtushinnangute andmine, ülikooliga kooskõlastamata ja varalise kasu saamise eesmärgil ülikooli poolt pakutavate õppimisvõimaluste või teenuste vahendamine või ülikooli tutvustavate materjalide koostamine ja levitamine või muud tegevused, millega põhjustatakse ülikoolile varalist või mainekahju; 
+            9) muid senati kehtestatud akadeemilise eetika koodeksist tulenevaid juhte. 
+        (2) Juhul kui õppur eksib akadeemiliste tavade või üldtunnustatud käitumisnormide vastu, on dekaanil õigus sõltuvalt eksimuse raskusest: 
+            1) teha õppurile noomitus; 
+            2) esitada esildis üliõpilase eksmatrikuleerimiseks õppeprorektorile; 
+            3) leping eksterniga erakorraliselt üles öelda. 
+        (3) Dekaan võib kehtestada akadeemiliste tavade rikkumise ja ebaväärika käitumise menetlemise korra teaduskonnas.
+10. peatükk  
+MUUD SÄTTED
+    § 34.  Teavitamine ja nõustamine
+        (1) Ülikool edastab ametlikud teated ja korraldused õppetöö kohta ÕIS-i kaudu. ÕIS-i kaudu edastatud teated loetakse üliõpilasele kätte toimetatuks kui teate saatmisest on möödunud kolm päeva. Õppejõud võib õppeaine raames kasutada informatiivse sisuga teadete edastamiseks ka teisi kättesaadavaid suhtluskanaleid, teavitades sellest eelnevalt üliõpilasi.
+        (2) Üliõpilasele ülikooli poolt loodud e-posti aadressile saadetud teade loetakse edastatuks ning üliõpilasele kätte toimetatuks kui saatmisest on möödunud kolm päeva.
+        (3) Kontaktandmete muutumisel kannab üliõpilane uued andmed viivitamatult ÕIS-i.
+        (4) Üliõpilasel on õigus pöörduda teaduskonna, üliõpilasesinduse, õppeosakonna ja teiste struktuuriüksuste poole informatsiooni ja nõu saamiseks.
+        (5) Välisüliõpilane on kohustatud osalema nõustamisel, kui kutse esitab ülikooli õppeosakonna töötaja.
+(6) Üliõpilasel on tagatud juurdepääs ÕIS-ile alates immatrikuleerimisest kogu õppeaja vältel ja sada päeva pärast eksmatrikuleerimist.
+11. peatükk 
+ÕPPETEGEVUSEGA SEOTUD OTSUSTE VAIDLUSTAMINE
+    § 35.  Lõputöö ja lõpueksamiga  seotud otsuste vaidlustamine
+        (1) Lõputöö ja lõpueksami hindamisega seotud otsuste vaidlustamiseks on üliõpilasel õigus esitada vaie otsuse tegijale kolme tööpäeva jooksul lõputöö/lõpueksami hindamise kohta otsuse teatavaks tegemisest alates. 
+        (2) Iga isik, sh üliõpilane, võib vaidlustada kaitsmistulemused kui lõputöös esitatud andmed ei vasta tegelikkusele või kui lõputööna on esitatud teise isiku lõputöö või selle osa või mõni muu autoriõigustega kaitstud teos või selle osa. 
+        (3) Õppeprorektorile esitatakse kirjalik või suuline vaie kolmekümne kalendripäeva jooksul alates väidetavast rikkumisest teada saamisest. Suuline vaie protokollitakse ja sellele võetakse vaide esitaja allkiri.
+        (4) Õppeprorektor moodustab vaide läbivaatamiseks sõltumatu komisjoni. Komisjon esitab õppeprorektorile põhjendatud seisukoha kahekümne kalendripäeva jooksul arvates vaide esitamise päevast.
+        (5) Õppeprorektor võtab komisjoni seisukoha alusel vastu ühe järgmistest otsustest:
+            1) tunnistab akadeemilise kraadi andmise otsuse ja diplomi kehtetuks;
+            2) jätab vaide rahuldamata.
+        (6) Akadeemilise kraadi ja diplomi kehtetuks tunnistamisel otsustab õppeprorektor järgmist:
+            1) lubada lõputöö korduskaitsmisele;
+            2) lubada esitada uus lõputöö kaitsmiseks;
+            3) eksmatrikuleerida üliõpilane ebaväärika käitumise tõttu.
+        (7) Kui üliõpilane oli eksmatrikuleeritud seoses õppekava täitmise ja diplomi andmisega enne käesoleva paragrahvi lõike 6 punktis 3 sätestatud otsust, tunnistab õppeprorektor eksmatrikuleerimise seoses õppekava täitmise ja diplomi andmisega kehtetuks ning üliõpilane eksmatrikuleeritakse ebaväärika käitumise tõttu.
+        (8) Akadeemilise kraadi ja diplomi kehtetuks tunnistamise otsus avalikustatakse.
+    § 36.  Muude õppekorralduslike otsuste vaidlustamine
+(1) Muude õppekorralduslike otsuste vaidlustamiseks on üliõpilasel õigus esitada kirjalik vaie otsuse tegijale kümne tööpäeva jooksul otsuse teatavaks tegemisest alates. Üliõpilase vaidele tuleb vastata kolme tööpäeva jooksul alates vaide saamisest. 
+        (2) Kui vaie jäetakse rahuldamata, võib üliõpilane esitada kirjaliku allkirjastatud apellatsiooni dekaanile kolmekümne kalendripäeva jooksul alates otsusest teada saamisest. Dekaan vastab apellatsioonile kümne kalendripäeva jooksul alates apellatsiooni esitamisest.
+        (3) Apellatsioonile vastamise menetlustähtaega võib dekaan pikendada kuni kolmkümmend  kalendripäeva, teavitades sellest vaide esitajat ÕIS-i kaudu või e-posti teel.
+        (4) Kui vaie käsitleb hindamist, on hindamise objektiivsuse tagamiseks dekaanil põhjendatud juhtudel õigus moodustada õppeaine õpiväljundite saavutamise hindamiseks komisjon. Komisjon teeb otsuse konsensuslikult.
+    § 37.  Vaideotsus
+Vaideotsus vormistatakse kirjalikult ja edastatakse vaide esitajale ÕIS-i kaudu või e-posti teel või antakse üle allkirja vastu.
+12. peatükk 
+RAKENDUSSÄTTED
+    § 38.  Määruste kehtetuks tunnistamine
+Tallinna Tehnikaülikooli senati 20.05.2025 määrus nr 4 „Õppekorralduse eeskiri“  tunnistatakse kehtetuks. 
+    § 39.  Eeskirja § 10 lõigete 1 ja 2 kohaldamine
+Eeskirja § 10 lõigetes 1 ja 2 sätestatud õppekulude hüvitamise regulatsiooni kohaldatakse alates 2024/2025. õppeaastast kõrgkooli immatrikuleeritud üliõpilasele ja  enne 2024/2025. õppeaastat kõrgkooli immatrikuleeritud üliõpilasele alates 2027/2028. õppeaastast.
+    § 40.  Õpingukava esitamine 2027. a veebruaris aja- või asendusteenistusse võetud õppuritele
+2027. a veebruaris aja- või asendusteenistusse võetud õppuril on õigus esitada õpingukava ühe nädala jooksul aja- või asendusteenistuse lõppemisest. 
+    § 41.  Kuressaare kolledži ja Virumaa kolledži direktori pädevus dekaani õiguste ja kohustuste täitmisel
+Kuressaare kolledži ja Virumaa kolledži direktor täidavad dekaani õigusi ja kohustusi enda juhitavas kolledžis ulatuses, mis on sätestatud käesolevas eeskirjas.
+    § 42.  Määruse jõustumine
+        (1) Rakendatakse tagasiulatuvalt alates 21.05.2026.
+        (2) Määruse § 21 lõige 3 jõustub 31.08.2026. a.
+        (3) Määruse § 41 jõustub 01.08.2026. a.
+

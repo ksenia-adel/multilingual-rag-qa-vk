@@ -1,0 +1,21 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+data/app.db
+data/chroma/
+!data/.gitkeep
+!data/chroma/.gitkeep
+
+data/evaluation/
+
+outputs/
+
+# runtime copies of uploaded files (documents/ is the source of the shipped documents)
+uploads/*
+!uploads/.gitkeep
+
+# Streamlit Community Cloud secrets (API keys, admin password)
+.streamlit/secrets.toml

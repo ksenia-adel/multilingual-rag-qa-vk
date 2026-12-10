@@ -1,0 +1,11 @@
+# TalTech colour palette (https://taltech.ee brand colours).
+[theme]
+base = "light"
+primaryColor = "#E4067E"            # TT Magenta
+backgroundColor = "#FFFFFF"         # TT White
+secondaryBackgroundColor = "#DADAE4" # TT Grey 2
+textColor = "#342B60"               # TT Dark Blue
+linkColor = "#AA1352"               # TT Burgundy
+
+[client]
+toolbarMode = "minimal"   # hides Streamlit's English "Deploy" button and developer menu
